@@ -11,7 +11,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:46:44.902434+00:00"
+    "scraped_at": "2026-11-30T08:47:29.271788+00:00"
   },
   {
     "id": "ceda61484e2b3e073cb8a9b15c2e55f8",
@@ -25,7 +25,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:46:44.901888+00:00"
+    "scraped_at": "2026-11-30T08:47:29.270877+00:00"
   },
   {
     "id": "1cef7f99ebcd0e1950f63ec03502aa1d",
@@ -39,7 +39,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:49:02.038493+00:00"
+    "scraped_at": "2026-11-30T08:49:48.896829+00:00"
   },
   {
     "id": "52904ed4a5ceb9e8190cf67b4a2a5adf",
@@ -53,7 +53,7 @@
     "source_name": "Ramanujan Math Society",
     "source_url": "https://www.ramanujanmathsociety.org/",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:48:35.489410+00:00"
+    "scraped_at": "2026-11-30T08:49:22.251623+00:00"
   },
   {
     "id": "45fe337cb4030ce69caa20cc0c288687",
@@ -67,7 +67,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:49:02.038299+00:00"
+    "scraped_at": "2026-11-30T08:49:48.896471+00:00"
   },
   {
     "id": "e84b6044d31bd9547e11888b7fc4d589",
@@ -81,7 +81,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:46:44.901629+00:00"
+    "scraped_at": "2026-11-30T08:47:29.270431+00:00"
   },
   {
     "id": "37e1dd1ca28c4f4cbfa52793335fb259",
@@ -95,7 +95,7 @@
     "source_name": "HBCSE Olympiads",
     "source_url": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2025-2026/",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:48:56.950058+00:00"
+    "scraped_at": "2026-11-30T08:49:44.085414+00:00"
   },
   {
     "id": "967b00b2c4b3c2d7c92e1a7eb4a918bc",
@@ -109,7 +109,7 @@
     "source_name": "IASC-ISI",
     "source_url": "https://iasc-isi.org/",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:48:47.622700+00:00"
+    "scraped_at": "2026-11-30T08:49:34.105166+00:00"
   },
   {
     "id": "3e63c233f5b96f4a23090ffe8c7b85cf",
@@ -123,7 +123,7 @@
     "source_name": "IMO Official",
     "source_url": "https://www.imo-official.org",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:49:43.293740+00:00"
+    "scraped_at": "2026-11-30T08:50:10.467892+00:00"
   },
   {
     "id": "ec59ac4b766d6787f3f3c585a08697a3",
@@ -137,7 +137,21 @@
     "source_name": "IMO Official",
     "source_url": "https://www.imo-official.org",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:49:43.293806+00:00"
+    "scraped_at": "2026-11-30T08:50:10.468001+00:00"
+  },
+  {
+    "id": "296cd4ad57d3d59a9f338540f88828bc",
+    "title": "Skip to main content",
+    "description": "Skip to main content Site switcher IMU ICMI CDC CoP CWM ICHM InternationalMathematicalUnion IMU Main navigation Organization About Mission Statutes General Assembly IMU Executive Committee IMU Representatives IMU Secretariat IMU Circle IMU News ISC Membership IMU Archive IMU History Membership IMU Membership Members Associate Members Affiliate Members Membership Dues Candidacy for Membership Circ…",
+    "url": "https://www.mathunion.org/icm/icm-2026#main-content",
+    "deadline": "2026-07-30",
+    "event_date": "2026-07-30",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "ICM 2026",
+    "source_url": "https://www.mathunion.org/icm/icm-2026",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:09.367307+00:00"
   },
   {
     "id": "77377557319f98ea836823b981d37c1e",
@@ -151,7 +165,7 @@
     "source_name": "Mathseon Notifications",
     "source_url": "https://mathseon.in/notifications/",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:46:43.574116+00:00"
+    "scraped_at": "2026-11-30T08:47:27.972834+00:00"
   },
   {
     "id": "567308212ab9427b3af5275861080f48",
@@ -165,7 +179,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:46:44.901473+00:00"
+    "scraped_at": "2026-11-30T08:47:29.270196+00:00"
   },
   {
     "id": "100b50cca3835b66bac5f90fb43a2e41",
@@ -179,7 +193,7 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:48:48.121066+00:00"
+    "scraped_at": "2026-11-30T08:49:34.666497+00:00"
   },
   {
     "id": "cb128183bda3fcef627c26ccc6a39d59",
@@ -193,7 +207,7 @@
     "source_name": "P Kalika",
     "source_url": "https://pkalika.in/webinars-workshop-conference/",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:46:43.786098+00:00"
+    "scraped_at": "2026-11-30T08:47:28.142353+00:00"
   },
   {
     "id": "d3b4b50e67d0310d570dd5b96a56a225",
@@ -207,7 +221,7 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:48:48.120895+00:00"
+    "scraped_at": "2026-11-30T08:49:34.666209+00:00"
   },
   {
     "id": "ac3289f69975cdbf6bd4cfe0dae20a2a",
@@ -221,7 +235,7 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:48:48.120954+00:00"
+    "scraped_at": "2026-11-30T08:49:34.666309+00:00"
   },
   {
     "id": "6505123d9c8f9adced3e38308fad6e2c",
@@ -235,21 +249,21 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-11-29T07:48:48.121006+00:00"
+    "scraped_at": "2026-11-30T08:49:34.666398+00:00"
   },
   {
-    "id": "0d2b436b2ec1774aefedf8256014ee9c",
-    "title": "See all 4,267 with submission open →",
-    "description": "Conferences in India – Call for Papers These 10 conferences in India invite researchers, academics and students to submit papers for their 2026 editions. Each call for papers here is still open, and the next one closes on 28 November 2026. DeadlineConferenceDate & place 28 Nov 2026 2026 International Conference on Big Data Analytics in Bioinformatics 3–4 Dec 2026 · Kolkata, India 28 Nov 2026 2026…",
-    "url": "https://www.allconferencealert.com/india?submission=open#events",
-    "deadline": "2026-11-28",
-    "event_date": "2026-11-28",
+    "id": "540990b5464d8763cb8354334ce03ea6",
+    "title": "Skip to main content",
+    "description": "Skip to main content Site switcher IMU ICMI CDC CoP CWM ICHM InternationalMathematicalUnion IMU Main navigation Organization About Mission Statutes General Assembly IMU Executive Committee IMU Representatives IMU Secretariat IMU Circle IMU News ISC Membership IMU Archive IMU History Membership IMU Membership Members Associate Members Affiliate Members Membership Dues Candidacy for Membership Circ…",
+    "url": "https://www.mathunion.org#main-content",
+    "deadline": "2026-11-27",
+    "event_date": "2026-11-27",
     "location": "India",
-    "category": "Conference",
-    "source_name": "AllConferenceAlert India Stat",
-    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": false,
-    "scraped_at": "2026-11-28T08:12:45.365806+00:00"
+    "category": "Workshop / School",
+    "source_name": "IMU",
+    "source_url": "https://www.mathunion.org",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:10.699699+00:00"
   },
   {
     "id": "6d1486264d389a1d1c8775c5f51341a7",
@@ -262,7 +276,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:47:08.384500+00:00"
   },
   {
@@ -276,7 +290,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:47:08.384593+00:00"
   },
   {
@@ -290,8 +304,50 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:47:08.384668+00:00"
+  },
+  {
+    "id": "669f9e6ebb7dbc82bec030bd8b696216",
+    "title": "International Conference on Business Economics and Finance (ICBEF)",
+    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 1 December 2026 to 3 April 2028. Conferences in India coming soon: International Conference on Business Economics and Finance (ICBEF) in Munnar on 1 December 2026, International Conference on Business Management and Social Innovation (ICBMSI) in Durgapur on 1 December, and National Conference on Advances in Elec…",
+    "url": "https://www.allconferencealert.com/conference/business-economics-and-finance-munnar-india-dec-2026-2567627",
+    "deadline": "2026-12-01",
+    "event_date": "2026-12-01",
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:48:09.868880+00:00"
+  },
+  {
+    "id": "a46f3bbcc52e6eed697d701757de2d0c",
+    "title": "International Conference on Business Management and Social Innovation (ICBMSI)",
+    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 1 December 2026 to 3 April 2028. Conferences in India coming soon: International Conference on Business Economics and Finance (ICBEF) in Munnar on 1 December 2026, International Conference on Business Management and Social Innovation (ICBMSI) in Durgapur on 1 December, and National Conference on Advances in Elec…",
+    "url": "https://www.allconferencealert.com/conference/business-management-and-social-innovation-durgapur-india-dec-2026-2552830",
+    "deadline": "2026-12-01",
+    "event_date": "2026-12-01",
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:48:09.869033+00:00"
+  },
+  {
+    "id": "314839704c276cc0365cbcb16c6e8eb2",
+    "title": "National Conference on Advances in Electrical, Electronics & Computer Engineering (NCAEECE)",
+    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 1 December 2026 to 3 April 2028. Conferences in India coming soon: International Conference on Business Economics and Finance (ICBEF) in Munnar on 1 December 2026, International Conference on Business Management and Social Innovation (ICBMSI) in Durgapur on 1 December, and National Conference on Advances in Elec…",
+    "url": "https://www.allconferencealert.com/conference/advances-in-electrical-electronics-and-computer-engineering-jhansi-india-dec-2026-2546128",
+    "deadline": "2026-12-01",
+    "event_date": "2026-12-01",
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:48:09.869167+00:00"
   },
   {
     "id": "41c876c249d31eaf966634df7e42c374",
@@ -598,7 +654,7 @@
     "category": "Fellowship / Award",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:41.469405+00:00"
   },
   {
@@ -106690,7 +106746,7 @@
     "category": "Conference",
     "source_name": "DataEvents.co ML",
     "source_url": "https://dataevents.co/ml",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:46:47.130950+00:00"
   },
   {
@@ -106704,7 +106760,7 @@
     "category": "Workshop / School",
     "source_name": "MathMeetings.net",
     "source_url": "https://mathmeetings.net/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:46:53.910814+00:00"
   },
   {
@@ -106718,7 +106774,7 @@
     "category": "Conference",
     "source_name": "MathMeetings.net",
     "source_url": "https://mathmeetings.net/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:46:53.910833+00:00"
   },
   {
@@ -106732,7 +106788,7 @@
     "category": "Conference",
     "source_name": "MathMeetings.net",
     "source_url": "https://mathmeetings.net/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:46:53.910911+00:00"
   },
   {
@@ -106746,7 +106802,7 @@
     "category": "Conference",
     "source_name": "MathMeetings.net",
     "source_url": "https://mathmeetings.net/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:46:53.910928+00:00"
   },
   {
@@ -106760,7 +106816,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:47:07.515442+00:00"
   },
   {
@@ -106774,7 +106830,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:47:07.515464+00:00"
   },
   {
@@ -106788,7 +106844,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:47:07.515509+00:00"
   },
   {
@@ -106802,7 +106858,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:47:08.385381+00:00"
   },
   {
@@ -106816,7 +106872,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:47:08.385420+00:00"
   },
   {
@@ -106830,7 +106886,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:47:08.385458+00:00"
   },
   {
@@ -106844,7 +106900,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:39.616462+00:00"
   },
   {
@@ -106858,7 +106914,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:39.616483+00:00"
   },
   {
@@ -106872,7 +106928,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:39.616504+00:00"
   },
   {
@@ -106886,7 +106942,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:39.616524+00:00"
   },
   {
@@ -106900,7 +106956,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:39.616553+00:00"
   },
   {
@@ -106914,7 +106970,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:39.616811+00:00"
   },
   {
@@ -106928,7 +106984,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:39.616833+00:00"
   },
   {
@@ -106942,7 +106998,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:39.616876+00:00"
   },
   {
@@ -106956,7 +107012,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:41.468131+00:00"
   },
   {
@@ -106970,7 +107026,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:41.468926+00:00"
   },
   {
@@ -106984,7 +107040,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:41.468965+00:00"
   },
   {
@@ -106998,7 +107054,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:41.469008+00:00"
   },
   {
@@ -107012,7 +107068,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:41.469106+00:00"
   },
   {
@@ -107026,7 +107082,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:41.469298+00:00"
   },
   {
@@ -107040,7 +107096,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:41.469318+00:00"
   },
   {
@@ -107054,7 +107110,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:48:41.469338+00:00"
   },
   {
@@ -107068,7 +107124,595 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert Com",
     "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-11-29T07:49:14.778340+00:00"
+  },
+  {
+    "id": "fcb1b2abd60676fd9cebe4b3aa31013a",
+    "title": "Volume Vol. 95 Part (3-4) - 2026",
+    "description": "Volume Vol. 95 Part (3-4) - 2026",
+    "url": "https://indianmathsoc.org/pdf/Mathstudent-V95-part3-4-2026.pdf",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Indian Mathematical Society",
+    "source_url": "https://indianmathsoc.org/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:47:21.483059+00:00"
+  },
+  {
+    "id": "207d562f22a8fe94bfe11cb960edc490",
+    "title": "Conference Sites",
+    "description": "Conference Sites Atlanta Paris Sydney",
+    "url": "https://neurips.cc/virtual/2026/index.html",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "NeurIPS",
+    "source_url": "https://neurips.cc/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:47:38.899196+00:00"
+  },
+  {
+    "id": "f8c0acfde575120576deffe35cbe81b6",
+    "title": "International Conference on Mathematical, Physics, and Dynamics",
+    "description": "International Conference on Mathematical, Physics, and Dynamics ICMPD",
+    "url": "https://www.allconferencealert.com/conference/mathematical-physics-and-dynamics-montreal-canada-nov-2026-2990927",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:49:26.619788+00:00"
+  },
+  {
+    "id": "bb9079128d02654b98fe5db6cc252ade",
+    "title": "International Conference on Mathematics, Statistics and Applied Science",
+    "description": "International Conference on Mathematics, Statistics and Applied Science ICMSA",
+    "url": "https://www.allconferencealert.com/conference/mathematics-statistics-and-applied-science-nanjing-china-nov-2026-2561153",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:49:26.619830+00:00"
+  },
+  {
+    "id": "d5c903f40f149213d927d1d499580df0",
+    "title": "International Conference on Applied Physics and Mathematics",
+    "description": "International Conference on Applied Physics and Mathematics ICAPM",
+    "url": "https://www.allconferencealert.com/conference/applied-physics-and-mathematics-kuala-lumpur-malaysia-dec-2026-2172919",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:49:26.619936+00:00"
+  },
+  {
+    "id": "05ea4b8c680732c2b802ac35afa1fbd1",
+    "title": "International conference on Applied Science Mathematics and Statistics",
+    "description": "International conference on Applied Science Mathematics and Statistics ICASMS",
+    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-saitama-japan-dec-2026-2195116",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:49:26.619971+00:00"
+  },
+  {
+    "id": "53572dc5f631c6deb17f2db7b25f728f",
+    "title": "International Conference on Applied Physics and Mathematics",
+    "description": "International Conference on Applied Physics and Mathematics ICAPM",
+    "url": "https://www.allconferencealert.com/conference/applied-physics-and-mathematics-sharjah-uae-dec-2026-1920859",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:49:26.620039+00:00"
+  },
+  {
+    "id": "fbf48a6f13b63c65b639d0250a40720b",
+    "title": "International Conference on Quantum Control Engineering, Statistics and Analysis",
+    "description": "International Conference on Quantum Control Engineering, Statistics and Analysis ICQCESA",
+    "url": "https://www.allconferencealert.com/conference/quantum-control-engineering-statistics-and-analysis-fredericton-canada-dec-2026-2710852",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Stat",
+    "source_url": "https://www.allconferencealert.com/statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:49:28.184252+00:00"
+  },
+  {
+    "id": "9774bfa35bd7a3c59421095e11f124d2",
+    "title": "real time rendering",
+    "description": "real time rendering real time ray tracing video game techniques interactive graphics",
+    "url": "https://easychair.org/cfp/topic?tid=34626",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.109602+00:00"
+  },
+  {
+    "id": "576bd119118ea0080a9fa9cc3ef89a9a",
+    "title": "real time ray tracing",
+    "description": "real time rendering real time ray tracing video game techniques interactive graphics",
+    "url": "https://easychair.org/cfp/topic?tid=454209",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.109641+00:00"
+  },
+  {
+    "id": "1cf3dc639fc2d302d4f322adeabfa825",
+    "title": "video game techniques",
+    "description": "real time rendering real time ray tracing video game techniques interactive graphics",
+    "url": "https://easychair.org/cfp/topic?tid=40478939",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.109679+00:00"
+  },
+  {
+    "id": "8f03c2db8a062a8b51d4f5369edfe056",
+    "title": "interactive graphics",
+    "description": "real time rendering real time ray tracing video game techniques interactive graphics",
+    "url": "https://easychair.org/cfp/topic?tid=172628",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.109715+00:00"
+  },
+  {
+    "id": "7feaeef08e5df7af024c82537d896cb9",
+    "title": "design frictions",
+    "description": "design frictions design connections design potentials",
+    "url": "https://easychair.org/cfp/topic?tid=27980450",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.109808+00:00"
+  },
+  {
+    "id": "dad37f3280aaa74e20ed598d8d9273fb",
+    "title": "design connections",
+    "description": "design frictions design connections design potentials",
+    "url": "https://easychair.org/cfp/topic?tid=44631573",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.109852+00:00"
+  },
+  {
+    "id": "c33fee5697b29a85677835b4a7fc1213",
+    "title": "design potentials",
+    "description": "design frictions design connections design potentials",
+    "url": "https://easychair.org/cfp/topic?tid=28199519",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.109882+00:00"
+  },
+  {
+    "id": "93ae3e0d75ab0fd736f1ef2e2543bbc4",
+    "title": "peacebuilding governance human security",
+    "description": "peacebuilding governance human security peace security sustainable development inclusion youth social change peace research methodologies innovation",
+    "url": "https://easychair.org/cfp/topic?tid=44625826",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.109934+00:00"
+  },
+  {
+    "id": "12c85beaf45601fe2ddc73e450e78040",
+    "title": "peace security sustainable development",
+    "description": "peacebuilding governance human security peace security sustainable development inclusion youth social change peace research methodologies innovation",
+    "url": "https://easychair.org/cfp/topic?tid=44625827",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.109978+00:00"
+  },
+  {
+    "id": "b28d9e64e6c290bfd4130206cf253137",
+    "title": "inclusion youth social change",
+    "description": "peacebuilding governance human security peace security sustainable development inclusion youth social change peace research methodologies innovation",
+    "url": "https://easychair.org/cfp/topic?tid=44625828",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110020+00:00"
+  },
+  {
+    "id": "383bc84b1cef9742982e5213e0abb87a",
+    "title": "peace research methodologies innovation",
+    "description": "peacebuilding governance human security peace security sustainable development inclusion youth social change peace research methodologies innovation",
+    "url": "https://easychair.org/cfp/topic?tid=44625829",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110062+00:00"
+  },
+  {
+    "id": "4c9cdecf17ff2ec08db400a8798afefe",
+    "title": "ISEC 2027 - DocSym",
+    "description": "ISEC 2027 - DocSym",
+    "url": "https://easychair.org/cfp/isec2027-docsym",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110090+00:00"
+  },
+  {
+    "id": "6303684a66eea9049d9d22f8de923b74",
+    "title": "empirical software engineering",
+    "description": "formal methods empirical software engineering ai4se and se4ai software production engineering",
+    "url": "https://easychair.org/cfp/topic?tid=35652",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110168+00:00"
+  },
+  {
+    "id": "5d3d4aa4887a2d69518dd9c4ca009b84",
+    "title": "ai4se and se4ai",
+    "description": "formal methods empirical software engineering ai4se and se4ai software production engineering",
+    "url": "https://easychair.org/cfp/topic?tid=44624492",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110205+00:00"
+  },
+  {
+    "id": "d0ed6112ac6a9b6f9056c81429bdd081",
+    "title": "software production engineering",
+    "description": "formal methods empirical software engineering ai4se and se4ai software production engineering",
+    "url": "https://easychair.org/cfp/topic?tid=38635605",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110244+00:00"
+  },
+  {
+    "id": "a52686ab5fb8fc746a9839c3e2b458c8",
+    "title": "educational innovation",
+    "description": "educational innovation university industry collaboration regional development cocreation in higher education",
+    "url": "https://easychair.org/cfp/topic?tid=358790",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110376+00:00"
+  },
+  {
+    "id": "72871bae84c05717cda1221fa2ce0444",
+    "title": "university industry collaboration",
+    "description": "educational innovation university industry collaboration regional development cocreation in higher education",
+    "url": "https://easychair.org/cfp/topic?tid=179792",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110414+00:00"
+  },
+  {
+    "id": "d377abbd76fba52951981f572623b7eb",
+    "title": "regional development",
+    "description": "educational innovation university industry collaboration regional development cocreation in higher education",
+    "url": "https://easychair.org/cfp/topic?tid=167804",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110450+00:00"
+  },
+  {
+    "id": "5994797a002d5d586301e836b6979e5e",
+    "title": "cocreation in higher education",
+    "description": "educational innovation university industry collaboration regional development cocreation in higher education",
+    "url": "https://easychair.org/cfp/topic?tid=44614310",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110488+00:00"
+  },
+  {
+    "id": "02c95789d7e6c24fc112e20ea3cd6d48",
+    "title": "construction engineering",
+    "description": "construction engineering urban governance building industrialization built environment resilience",
+    "url": "https://easychair.org/cfp/topic?tid=72750",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110549+00:00"
+  },
+  {
+    "id": "464afaa431b552fb2cb6468c70033a87",
+    "title": "urban governance",
+    "description": "construction engineering urban governance building industrialization built environment resilience",
+    "url": "https://easychair.org/cfp/topic?tid=668022",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110596+00:00"
+  },
+  {
+    "id": "3afa4954e302129687f3374c0c122098",
+    "title": "building industrialization",
+    "description": "construction engineering urban governance building industrialization built environment resilience",
+    "url": "https://easychair.org/cfp/topic?tid=911669",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110630+00:00"
+  },
+  {
+    "id": "51f4c5762cf93b99090b438a297aee1a",
+    "title": "built environment resilience",
+    "description": "construction engineering urban governance building industrialization built environment resilience",
+    "url": "https://easychair.org/cfp/topic?tid=40563703",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110667+00:00"
+  },
+  {
+    "id": "0b286a8cee10c285838fad6e1694adc1",
+    "title": "big data mining",
+    "description": "computer vision natural language processing big data mining intelligent learning",
+    "url": "https://easychair.org/cfp/topic?tid=1965688",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110790+00:00"
+  },
+  {
+    "id": "429525c9fdcb54a0b5766f99194652c9",
+    "title": "intelligent learning",
+    "description": "computer vision natural language processing big data mining intelligent learning",
+    "url": "https://easychair.org/cfp/topic?tid=94891",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110829+00:00"
+  },
+  {
+    "id": "43b0833be221384153b5d833df121c12",
+    "title": "computer graphics",
+    "description": "computer graphics computer vision techniques multimedia technology image processing theory",
+    "url": "https://easychair.org/cfp/topic?tid=17719",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110893+00:00"
+  },
+  {
+    "id": "d0202400037cbd7e5da20218adc56df1",
+    "title": "computer vision techniques",
+    "description": "computer graphics computer vision techniques multimedia technology image processing theory",
+    "url": "https://easychair.org/cfp/topic?tid=1706749",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110935+00:00"
+  },
+  {
+    "id": "c128366e77c95a07ab6cbfd4256bdd35",
+    "title": "multimedia technology",
+    "description": "computer graphics computer vision techniques multimedia technology image processing theory",
+    "url": "https://easychair.org/cfp/topic?tid=162921",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.110976+00:00"
+  },
+  {
+    "id": "c1ffba386106687c1dc37aa7ce135b7f",
+    "title": "image processing theory",
+    "description": "computer graphics computer vision techniques multimedia technology image processing theory",
+    "url": "https://easychair.org/cfp/topic?tid=1178859",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.111012+00:00"
+  },
+  {
+    "id": "a822e536ad1e2eadf358127e4a4ea305",
+    "title": "robotics systems",
+    "description": "artificial intelligence robotics systems intelligent navigation robotics control",
+    "url": "https://easychair.org/cfp/topic?tid=1384029",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.111092+00:00"
+  },
+  {
+    "id": "16eed02af3450f83d035e3b8774fe8d9",
+    "title": "intelligent navigation",
+    "description": "artificial intelligence robotics systems intelligent navigation robotics control",
+    "url": "https://easychair.org/cfp/topic?tid=329785",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.111127+00:00"
+  },
+  {
+    "id": "daff24d757b50eaed22d708c13ca24e6",
+    "title": "robotics control",
+    "description": "artificial intelligence robotics systems intelligent navigation robotics control",
+    "url": "https://easychair.org/cfp/topic?tid=17771925",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.111160+00:00"
+  },
+  {
+    "id": "55a189dd5fcc7850ddab255b49dd388a",
+    "title": "intelligent control",
+    "description": "intelligent control smart sensors space systems intelligent electronic systems",
+    "url": "https://easychair.org/cfp/topic?tid=3943",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.111200+00:00"
+  },
+  {
+    "id": "dad261ed3c3a25c706c3ff4060f87ebb",
+    "title": "intelligent electronic systems",
+    "description": "intelligent control smart sensors space systems intelligent electronic systems",
+    "url": "https://easychair.org/cfp/topic?tid=31849262",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-11-30T08:50:08.111299+00:00"
   }
 ]
