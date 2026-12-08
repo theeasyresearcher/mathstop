@@ -11,7 +11,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:42:27.298648+00:00"
+    "scraped_at": "2026-12-08T11:04:55.030362+00:00"
   },
   {
     "id": "ceda61484e2b3e073cb8a9b15c2e55f8",
@@ -25,7 +25,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:42:27.297537+00:00"
+    "scraped_at": "2026-12-08T11:04:55.029641+00:00"
   },
   {
     "id": "1cef7f99ebcd0e1950f63ec03502aa1d",
@@ -39,7 +39,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:46.423504+00:00"
+    "scraped_at": "2026-12-08T11:06:03.895567+00:00"
   },
   {
     "id": "52904ed4a5ceb9e8190cf67b4a2a5adf",
@@ -53,7 +53,7 @@
     "source_name": "Ramanujan Math Society",
     "source_url": "https://www.ramanujanmathsociety.org/",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:21.225641+00:00"
+    "scraped_at": "2026-12-08T11:05:28.590132+00:00"
   },
   {
     "id": "45fe337cb4030ce69caa20cc0c288687",
@@ -67,7 +67,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:46.423108+00:00"
+    "scraped_at": "2026-12-08T11:06:03.895321+00:00"
   },
   {
     "id": "e84b6044d31bd9547e11888b7fc4d589",
@@ -81,7 +81,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:42:27.296992+00:00"
+    "scraped_at": "2026-12-08T11:04:55.029305+00:00"
   },
   {
     "id": "37e1dd1ca28c4f4cbfa52793335fb259",
@@ -95,7 +95,21 @@
     "source_name": "HBCSE Olympiads",
     "source_url": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2025-2026/",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:41.887158+00:00"
+    "scraped_at": "2026-12-08T11:05:59.691359+00:00"
+  },
+  {
+    "id": "540990b5464d8763cb8354334ce03ea6",
+    "title": "Skip to main content",
+    "description": "Skip to main content Site switcher IMU ICMI CDC CoP CWM ICHM InternationalMathematicalUnion IMU Main navigation Organization About Mission Statutes General Assembly IMU Executive Committee IMU Representatives IMU Secretariat IMU Circle IMU News ISC Membership IMU Archive IMU History Membership IMU Membership Members Associate Members Affiliate Members Membership Dues Candidacy for Membership Circ…",
+    "url": "https://www.mathunion.org#main-content",
+    "deadline": "2026-06-01",
+    "event_date": "2026-06-01",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "IMU",
+    "source_url": "https://www.mathunion.org",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:27.299454+00:00"
   },
   {
     "id": "967b00b2c4b3c2d7c92e1a7eb4a918bc",
@@ -109,7 +123,7 @@
     "source_name": "IASC-ISI",
     "source_url": "https://iasc-isi.org/",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:32.682489+00:00"
+    "scraped_at": "2026-12-08T11:05:50.065428+00:00"
   },
   {
     "id": "3e63c233f5b96f4a23090ffe8c7b85cf",
@@ -123,7 +137,7 @@
     "source_name": "IMO Official",
     "source_url": "https://www.imo-official.org",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:45:06.599315+00:00"
+    "scraped_at": "2026-12-08T11:06:27.086408+00:00"
   },
   {
     "id": "ec59ac4b766d6787f3f3c585a08697a3",
@@ -137,7 +151,7 @@
     "source_name": "IMO Official",
     "source_url": "https://www.imo-official.org",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:45:06.599458+00:00"
+    "scraped_at": "2026-12-08T11:06:27.086492+00:00"
   },
   {
     "id": "296cd4ad57d3d59a9f338540f88828bc",
@@ -151,7 +165,7 @@
     "source_name": "ICM 2026",
     "source_url": "https://www.mathunion.org/icm/icm-2026",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:45:04.626035+00:00"
+    "scraped_at": "2026-12-08T11:06:23.720801+00:00"
   },
   {
     "id": "77377557319f98ea836823b981d37c1e",
@@ -165,7 +179,7 @@
     "source_name": "Mathseon Notifications",
     "source_url": "https://mathseon.in/notifications/",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:42:25.903960+00:00"
+    "scraped_at": "2026-12-08T11:04:53.520656+00:00"
   },
   {
     "id": "567308212ab9427b3af5275861080f48",
@@ -179,7 +193,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:42:27.296731+00:00"
+    "scraped_at": "2026-12-08T11:04:55.029113+00:00"
   },
   {
     "id": "100b50cca3835b66bac5f90fb43a2e41",
@@ -193,7 +207,7 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:33.174773+00:00"
+    "scraped_at": "2026-12-08T11:05:50.946556+00:00"
   },
   {
     "id": "cb128183bda3fcef627c26ccc6a39d59",
@@ -207,7 +221,7 @@
     "source_name": "P Kalika",
     "source_url": "https://pkalika.in/webinars-workshop-conference/",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:42:26.052687+00:00"
+    "scraped_at": "2026-12-08T11:04:53.648027+00:00"
   },
   {
     "id": "d3b4b50e67d0310d570dd5b96a56a225",
@@ -221,7 +235,7 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:33.174397+00:00"
+    "scraped_at": "2026-12-08T11:05:50.946339+00:00"
   },
   {
     "id": "ac3289f69975cdbf6bd4cfe0dae20a2a",
@@ -235,7 +249,7 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:33.174527+00:00"
+    "scraped_at": "2026-12-08T11:05:50.946414+00:00"
   },
   {
     "id": "6505123d9c8f9adced3e38308fad6e2c",
@@ -249,63 +263,7 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:33.174643+00:00"
-  },
-  {
-    "id": "6fe34d7d43e504de150ca70ba6c1c7b2",
-    "title": "Terence Tao on Proof, Beauty, and the Future of Mathematics",
-    "description": "“Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026.",
-    "url": "https://conversationswithtyler.com/episodes/terence-tao/",
-    "deadline": "2026-11-11",
-    "event_date": "2026-11-11",
-    "location": "World",
-    "category": "Conference",
-    "source_name": "Terence Tao Blog",
-    "source_url": "https://terrytao.wordpress.com",
-    "is_new": true,
-    "scraped_at": "2026-12-07T08:45:33.762343+00:00"
-  },
-  {
-    "id": "540990b5464d8763cb8354334ce03ea6",
-    "title": "Skip to main content",
-    "description": "Skip to main content Site switcher IMU ICMI CDC CoP CWM ICHM InternationalMathematicalUnion IMU Main navigation Organization About Mission Statutes General Assembly IMU Executive Committee IMU Representatives IMU Secretariat IMU Circle IMU News ISC Membership IMU Archive IMU History Membership IMU Membership Members Associate Members Affiliate Members Membership Dues Candidacy for Membership Circ…",
-    "url": "https://www.mathunion.org#main-content",
-    "deadline": "2026-11-27",
-    "event_date": "2026-11-27",
-    "location": "India",
-    "category": "Workshop / School",
-    "source_name": "IMU",
-    "source_url": "https://www.mathunion.org",
-    "is_new": true,
-    "scraped_at": "2026-12-07T08:45:06.808144+00:00"
-  },
-  {
-    "id": "661125c428b901d0516dc687ca2e4c6c",
-    "title": "talk of 1 December 2026",
-    "description": "“If you don’t have an opinion on your own cognition, someone in Silicon Valley is going to come along and create one for you. And they’re going to say `Your cognition is the same as my embedding, and I can replace you with it’.” — Barry O’Reilly, talk of 1 December 2026",
-    "url": "https://www.youtube.com/watch?v=kVOndhi7CI0",
-    "deadline": "2026-12-01",
-    "event_date": "2026-12-01",
-    "location": "India",
-    "category": "Conference",
-    "source_name": "Terence Tao Blog",
-    "source_url": "https://terrytao.wordpress.com",
-    "is_new": true,
-    "scraped_at": "2026-12-07T08:45:33.760537+00:00"
-  },
-  {
-    "id": "7012a8de62f93dac778164ca87e5ecc7",
-    "title": "ordered Meta to pay $25 billion",
-    "description": "Today is 3 December 2026. Ten years ago to the day, the story that became the Cambridge Analytica–Facebook scandal broke (original, English). I had spent the year before researching it, it really exploded in March 2018, which led to a one day wipe off of over $100 billion off Facebook’s market value after its second-quarter results of 2018. For years, I kept on chasing the evidence, much of it wi…",
-    "url": "https://pbs.org/newshour/nation/meta-must-pay-new-mexico-25-billion-its-biggest-fine-ever-for-deceiving-users-about-facebook-privacy",
-    "deadline": "2026-12-03",
-    "event_date": "2026-12-03",
-    "location": "World",
-    "category": "Exam / Notification",
-    "source_name": "Terence Tao Blog",
-    "source_url": "https://terrytao.wordpress.com",
-    "is_new": true,
-    "scraped_at": "2026-12-07T08:45:33.760960+00:00"
+    "scraped_at": "2026-12-08T11:05:50.946481+00:00"
   },
   {
     "id": "9b6d9b316d14ebdb3e3b28a65b523341",
@@ -319,91 +277,7 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-07T08:44:33.175912+00:00"
-  },
-  {
-    "id": "402bbeb985695e9573230482b4f9026d",
-    "title": "International conference on Applied Science Mathematics and Statistics (ICASMS)",
-    "description": "Find upcoming Mathematics conferences in India from 6 December 2026 to 30 July 2027, with a date-wise list to help you explore upcoming events and plan your participation. The next upcoming conferences in India: International conference on Applied Science Mathematics and Statistics (ICASMS), held in Kharagpur from 6 December 2026, International Conference on Applied Science Mathematics and Statis…",
-    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-kharagpur-india-dec-2026-2555854",
-    "deadline": "2026-12-06",
-    "event_date": "2026-12-06",
-    "location": "India",
-    "category": "Workshop / School",
-    "source_name": "AllConferenceAlert India Math",
-    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-05T08:10:13.855467+00:00"
-  },
-  {
-    "id": "f6ff7778b69f33814fae95235603d5f4",
-    "title": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
-    "description": "Find upcoming Mathematics conferences in India from 6 December 2026 to 30 July 2027, with a date-wise list to help you explore upcoming events and plan your participation. The next upcoming conferences in India: International conference on Applied Science Mathematics and Statistics (ICASMS), held in Kharagpur from 6 December 2026, International Conference on Applied Science Mathematics and Statis…",
-    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-kollam-india-dec-2026-2567029",
-    "deadline": "2026-12-06",
-    "event_date": "2026-12-06",
-    "location": "India",
-    "category": "Workshop / School",
-    "source_name": "AllConferenceAlert India Math",
-    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-05T08:10:13.855614+00:00"
-  },
-  {
-    "id": "ea12e382b35de65a288134c26cc0f594",
-    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
-    "description": "Find upcoming Mathematics conferences in India from 6 December 2026 to 30 July 2027, with a date-wise list to help you explore upcoming events and plan your participation. The next upcoming conferences in India: International conference on Applied Science Mathematics and Statistics (ICASMS), held in Kharagpur from 6 December 2026, International Conference on Applied Science Mathematics and Statis…",
-    "url": "https://www.allconferencealert.com/conference/mathematical-physics-and-dynamics-puri-india-dec-2026-2531993",
-    "deadline": "2026-12-06",
-    "event_date": "2026-12-06",
-    "location": "India",
-    "category": "Workshop / School",
-    "source_name": "AllConferenceAlert India Math",
-    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-05T08:10:13.855750+00:00"
-  },
-  {
-    "id": "7537cee0a709c93cc51019e79f550cd1",
-    "title": "International Conference on Diabetes and Endocrinology (ICDE)",
-    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 6 December 2026 to 3 November 2034. Conferences in India coming soon: International Conference on Diabetes and Endocrinology (ICDE) in Mumbai on 6 December 2026, International Conference on Computer Science, Industrial Electronics (ICCSIE) in Nashik on 6 December, and International Conference on Aerospace and Ae…",
-    "url": "https://www.allconferencealert.com/conference/diabetes-and-endocrinology-mumbai-india-dec-2026-2767695",
-    "deadline": "2026-12-06",
-    "event_date": "2026-12-06",
-    "location": "India",
-    "category": "Conference",
-    "source_name": "AllConferenceAlert India Stat",
-    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-05T08:10:15.527142+00:00"
-  },
-  {
-    "id": "18f084cfbac0f0072ea4d5a2f6da1a60",
-    "title": "International Conference on Computer Science, Industrial Electronics (ICCSIE)",
-    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 6 December 2026 to 3 November 2034. Conferences in India coming soon: International Conference on Diabetes and Endocrinology (ICDE) in Mumbai on 6 December 2026, International Conference on Computer Science, Industrial Electronics (ICCSIE) in Nashik on 6 December, and International Conference on Aerospace and Ae…",
-    "url": "https://www.allconferencealert.com/conference/computer-science-industrial-electronics-nashik-india-dec-2026-2531193",
-    "deadline": "2026-12-06",
-    "event_date": "2026-12-06",
-    "location": "India",
-    "category": "Conference",
-    "source_name": "AllConferenceAlert India Stat",
-    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-05T08:10:15.527272+00:00"
-  },
-  {
-    "id": "de6daacb4934189f050db65762fedb74",
-    "title": "International Conference on Aerospace and Aerodynamics (ICAA)",
-    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 6 December 2026 to 3 November 2034. Conferences in India coming soon: International Conference on Diabetes and Endocrinology (ICDE) in Mumbai on 6 December 2026, International Conference on Computer Science, Industrial Electronics (ICCSIE) in Nashik on 6 December, and International Conference on Aerospace and Ae…",
-    "url": "https://www.allconferencealert.com/conference/aerospace-and-aerodynamics-jodhpur-india-dec-2026-2596425",
-    "deadline": "2026-12-06",
-    "event_date": "2026-12-06",
-    "location": "India",
-    "category": "Conference",
-    "source_name": "AllConferenceAlert India Stat",
-    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-05T08:10:15.527403+00:00"
+    "scraped_at": "2026-12-08T11:05:50.947285+00:00"
   },
   {
     "id": "fb8c60aabddfaee5c5a45209097a4a62",
@@ -584,7 +458,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:04.911028+00:00"
   },
   {
@@ -598,7 +472,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:04.911373+00:00"
   },
   {
@@ -612,7 +486,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:06.426583+00:00"
   },
   {
@@ -626,7 +500,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:06.426750+00:00"
   },
   {
@@ -640,7 +514,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:06.426906+00:00"
   },
   {
@@ -698,6 +572,90 @@
     "source_url": "https://www.isi-web.org",
     "is_new": false,
     "scraped_at": "2026-12-05T08:11:55.990611+00:00"
+  },
+  {
+    "id": "264ed6e114faaab6c499647d991fdde4",
+    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "description": "Find upcoming Mathematics conferences in India from 9 December 2026 to 20 August 2027, with a date-wise list to help you explore upcoming events and plan your participation. The next upcoming conferences in India: International Conference on Mathematical, Physics, and Dynamics (ICMPD), held in Gurgaon from 9 December 2026, International Conference on Applied Science Mathematics and Statistics (IC…",
+    "url": "https://www.allconferencealert.com/conference/mathematical-physics-and-dynamics-gurgaon-india-dec-2026-2532119",
+    "deadline": "2026-12-09",
+    "event_date": "2026-12-09",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:15.301544+00:00"
+  },
+  {
+    "id": "ba9ea0a77618a904eefe8df4cc325150",
+    "title": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "description": "Find upcoming Mathematics conferences in India from 9 December 2026 to 20 August 2027, with a date-wise list to help you explore upcoming events and plan your participation. The next upcoming conferences in India: International Conference on Mathematical, Physics, and Dynamics (ICMPD), held in Gurgaon from 9 December 2026, International Conference on Applied Science Mathematics and Statistics (IC…",
+    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-nagpur-india-dec-2026-2567069",
+    "deadline": "2026-12-09",
+    "event_date": "2026-12-09",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:15.301652+00:00"
+  },
+  {
+    "id": "fc69c1ef0cc90356c3ea3a1f076eac65",
+    "title": "International conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "description": "Find upcoming Mathematics conferences in India from 9 December 2026 to 20 August 2027, with a date-wise list to help you explore upcoming events and plan your participation. The next upcoming conferences in India: International Conference on Mathematical, Physics, and Dynamics (ICMPD), held in Gurgaon from 9 December 2026, International Conference on Applied Science Mathematics and Statistics (IC…",
+    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-sambalpur-india-dec-2026-2555926",
+    "deadline": "2026-12-09",
+    "event_date": "2026-12-09",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:15.301752+00:00"
+  },
+  {
+    "id": "1189614355c69c567cc9a17c999c15b9",
+    "title": "International Conference on Business Economics and Finance (ICBEF)",
+    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 9 December 2026 to 3 November 2034. Conferences in India coming soon: International Conference on Business Economics and Finance (ICBEF) in Pondicherry on 9 December 2026, National Conference on Advances in Electrical, Electronics & Computer Engineering (NCAEECE) in Digha on 9 December, and International Confere…",
+    "url": "https://www.allconferencealert.com/conference/business-economics-and-finance-pondicherry-india-dec-2026-2567735",
+    "deadline": "2026-12-09",
+    "event_date": "2026-12-09",
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:17.030942+00:00"
+  },
+  {
+    "id": "3cf0f8a15c8872897637f6cbb2d40116",
+    "title": "National Conference on Advances in Electrical, Electronics & Computer Engineering (NCAEECE)",
+    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 9 December 2026 to 3 November 2034. Conferences in India coming soon: International Conference on Business Economics and Finance (ICBEF) in Pondicherry on 9 December 2026, National Conference on Advances in Electrical, Electronics & Computer Engineering (NCAEECE) in Digha on 9 December, and International Confere…",
+    "url": "https://www.allconferencealert.com/conference/advances-in-electrical-electronics-and-computer-engineering-digha-india-dec-2026-2546196",
+    "deadline": "2026-12-09",
+    "event_date": "2026-12-09",
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:17.031045+00:00"
+  },
+  {
+    "id": "4b51329ce6fb3b201cf924367c44b67d",
+    "title": "International Conference on Business Management and Social Innovation (ICBMSI)",
+    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 9 December 2026 to 3 November 2034. Conferences in India coming soon: International Conference on Business Economics and Finance (ICBEF) in Pondicherry on 9 December 2026, National Conference on Advances in Electrical, Electronics & Computer Engineering (NCAEECE) in Digha on 9 December, and International Confere…",
+    "url": "https://www.allconferencealert.com/conference/business-management-and-social-innovation-gulbarga-india-dec-2026-2553006",
+    "deadline": "2026-12-09",
+    "event_date": "2026-12-09",
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:17.031143+00:00"
   },
   {
     "id": "c1df6618c3a1f33487e5607030a72115",
@@ -1004,7 +962,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:27.039808+00:00"
   },
   {
@@ -1074,7 +1032,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:27.039924+00:00"
   },
   {
@@ -110778,7 +110736,7 @@
     "category": "Conference",
     "source_name": "DataEvents.co ML",
     "source_url": "https://dataevents.co/ml",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:42:29.150450+00:00"
   },
   {
@@ -110792,7 +110750,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:04.913082+00:00"
   },
   {
@@ -110806,7 +110764,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:04.913125+00:00"
   },
   {
@@ -110820,7 +110778,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:04.913170+00:00"
   },
   {
@@ -110834,7 +110792,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:04.913215+00:00"
   },
   {
@@ -110848,7 +110806,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:10.532557+00:00"
   },
   {
@@ -110862,7 +110820,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:10.532825+00:00"
   },
   {
@@ -110876,7 +110834,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:10.533628+00:00"
   },
   {
@@ -110890,7 +110848,7 @@
     "category": "Workshop / School",
     "source_name": "Conference Alerts India Stat",
     "source_url": "https://www.conferencealerts.in/india/statistics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:12.096969+00:00"
   },
   {
@@ -110904,7 +110862,7 @@
     "category": "Workshop / School",
     "source_name": "Conference Alerts India Stat",
     "source_url": "https://www.conferencealerts.in/india/statistics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:43:12.097247+00:00"
   },
   {
@@ -110918,7 +110876,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:25.724793+00:00"
   },
   {
@@ -110932,7 +110890,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:25.724839+00:00"
   },
   {
@@ -110946,7 +110904,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:25.725061+00:00"
   },
   {
@@ -110960,7 +110918,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:25.725379+00:00"
   },
   {
@@ -110974,7 +110932,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:27.037591+00:00"
   },
   {
@@ -110988,7 +110946,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:27.039288+00:00"
   },
   {
@@ -111002,7 +110960,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:27.039456+00:00"
   },
   {
@@ -111016,7 +110974,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:27.039540+00:00"
   },
   {
@@ -111030,7 +110988,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:27.039672+00:00"
   },
   {
@@ -111044,7 +111002,7 @@
     "category": "Conference",
     "source_name": "WikiCFP Data Mining",
     "source_url": "http://www.wikicfp.com/cfp/call?conference=data+mining",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:34.700427+00:00"
   },
   {
@@ -111058,7 +111016,7 @@
     "category": "Conference",
     "source_name": "WikiCFP Machine Learning",
     "source_url": "http://www.wikicfp.com/cfp/call?conference=machine+learning",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:35.932810+00:00"
   },
   {
@@ -111072,7 +111030,441 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert Com",
     "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-07T08:44:58.329452+00:00"
+  },
+  {
+    "id": "6418c8927722e71b7a51cee25a53a0ed",
+    "title": "Global ISI Events",
+    "description": "Global ISI Events",
+    "url": "https://isi-web.org/index%2ephp/Global-ISI-Events",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ISI World Calendar",
+    "source_url": "https://isi-web.org/calendar",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:04:59.464442+00:00"
+  },
+  {
+    "id": "7fb3beeea37cac1be75faf4425b8285d",
+    "title": "Capacity Development",
+    "description": "Capacity Development",
+    "url": "https://isi-web.org/index%2ephp/capacity-development",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ISI World Calendar",
+    "source_url": "https://isi-web.org/calendar",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:04:59.464460+00:00"
+  },
+  {
+    "id": "a2b982f8311c9ee58e3d7fffe9ace140",
+    "title": "Webinars, Courses & Workshops",
+    "description": "Webinars, Courses & Workshops",
+    "url": "https://isi-web.org/index%2ephp/webinars-courses-workshops",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "ISI World Calendar",
+    "source_url": "https://isi-web.org/calendar",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:04:59.464517+00:00"
+  },
+  {
+    "id": "3c7af4a93dbd9c2e3c5636208ac8c3d9",
+    "title": "Awards & Prizes",
+    "description": "Awards & Prizes",
+    "url": "https://isi-web.org/index%2ephp/awards-prizes",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Fellowship / Award",
+    "source_name": "ISI World Calendar",
+    "source_url": "https://isi-web.org/calendar",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:04:59.464537+00:00"
+  },
+  {
+    "id": "37c5cd35891504a55728a6705d93aae6",
+    "title": "Scientific Journals",
+    "description": "Scientific Journals",
+    "url": "https://isi-web.org/index%2ephp/scientific-journals",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ISI World Calendar",
+    "source_url": "https://isi-web.org/calendar",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:04:59.464555+00:00"
+  },
+  {
+    "id": "e2381d13edc65763b4cd96f74d243a15",
+    "title": "Boris Kruglikov",
+    "description": "Boris Kruglikov",
+    "url": "https://math.uit.no/ansatte/boris/",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ResearchSeminars.org",
+    "source_url": "https://researchseminars.org/",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:06.007232+00:00"
+  },
+  {
+    "id": "d5bd1c35bf155d1e327141df687614a7",
+    "title": "International Conference on Mathematical Modelling, AI & Applied Sciences",
+    "description": "International Conference on Mathematical Modelling, AI & Applied Sciences ICMMAAS",
+    "url": "https://www.allconferencealert.com/conference/mathematical-modelling-ai-and-applied-sciences-pune-india-dec-2026-3011379",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:15.302877+00:00"
+  },
+  {
+    "id": "a78075c6c7aa534dc5e45327c7a9ce04",
+    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "description": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "url": "https://www.conferencealerts.in/event/icmpd-2026-asansol-2264250",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Math",
+    "source_url": "https://www.conferencealerts.in/india/mathematics",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:18.968821+00:00"
+  },
+  {
+    "id": "166763885ddc94b3e5b40e946b8963c6",
+    "title": "International Conference on Advances in Mathematics, Physics and Applied Science (ICAMPA)",
+    "description": "International Conference on Advances in Mathematics, Physics and Applied Science (ICAMPA)",
+    "url": "https://www.conferencealerts.in/event/icampa-2026-bhubaneswar-2276905",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Math",
+    "source_url": "https://www.conferencealerts.in/india/mathematics",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:18.969288+00:00"
+  },
+  {
+    "id": "03ccbfb9f3f05c75273fe26cf26ccfa7",
+    "title": "International Conference on Mathematics, Statistics and Applied Science (ICMSA)",
+    "description": "International Conference on Mathematics, Statistics and Applied Science (ICMSA)",
+    "url": "https://www.conferencealerts.in/event/icmsa-2026-imphal-2350483",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "Conference Alerts India Stat",
+    "source_url": "https://www.conferencealerts.in/india/statistics",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:20.210786+00:00"
+  },
+  {
+    "id": "edf4c185a64d6e3430e03f3b92592c92",
+    "title": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "description": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "url": "https://www.conferencealerts.in/event/icasms-2026-chennai-2298705",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "Conference Alerts India Stat",
+    "source_url": "https://www.conferencealerts.in/india/statistics",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:20.210932+00:00"
+  },
+  {
+    "id": "f3b495b8993d371cecba0de3d2dbb68c",
+    "title": "International Conference on Applied Physics and Mathematics",
+    "description": "International Conference on Applied Physics and Mathematics ICAPM",
+    "url": "https://www.allconferencealert.com/conference/applied-physics-and-mathematics-brisbane-australia-dec-2026-2172967",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:33.046123+00:00"
+  },
+  {
+    "id": "9257fe1b9b5b5aa9f893063b896449d8",
+    "title": "International Conference on Applied Science Mathematics and Statistics",
+    "description": "International Conference on Applied Science Mathematics and Statistics ICASMS",
+    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-hanoi-vietnam-dec-2026-2406300",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:33.046175+00:00"
+  },
+  {
+    "id": "363a803fe60dedc71580c94d358ff347",
+    "title": "International Conference on Applied Physics and Mathematics",
+    "description": "International Conference on Applied Physics and Mathematics ICAPM",
+    "url": "https://www.allconferencealert.com/conference/applied-physics-and-mathematics-osaka-japan-dec-2026-1920899",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:33.046324+00:00"
+  },
+  {
+    "id": "9e01b0cf946e845ee4fc638841c4f2c0",
+    "title": "Agentic AI Summit AustinFeb 24Austin, TX",
+    "description": "Agentic AI Summit AustinFeb 24Austin, TX",
+    "url": "https://world.aiacceleratorinstitute.com/location/agenticaiaustin/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Tryolabs AI Conf",
+    "source_url": "https://tryolabs.com/blog/machine-learning-deep-learning-conferences",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:51.435978+00:00"
+  },
+  {
+    "id": "0c2e35fa2a3d43fa8588b575364e8107",
+    "title": "Insurtech Insights Europe 2027Mar 3-4London, UK",
+    "description": "Insurtech Insights Europe 2027Mar 3-4London, UK",
+    "url": "https://www.insurtechinsights.com/europe/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Tryolabs AI Conf",
+    "source_url": "https://tryolabs.com/blog/machine-learning-deep-learning-conferences",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:51.436061+00:00"
+  },
+  {
+    "id": "e50d75d26242abced114e821b68e520e",
+    "title": "AMLD Intelligence Summit 2027Mar 9-11Lausanne, Switzerland",
+    "description": "AMLD Intelligence Summit 2027Mar 9-11Lausanne, Switzerland",
+    "url": "https://www.appliedmldays.org/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Tryolabs AI Conf",
+    "source_url": "https://tryolabs.com/blog/machine-learning-deep-learning-conferences",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:05:51.436144+00:00"
+  },
+  {
+    "id": "ec1ef73d9c368a66d466903d4110cc6d",
+    "title": "Bid Corrigendum of Writing Pad Chair at ISIBC",
+    "description": "Bid Corrigendum of Writing Pad Chair at ISIBC",
+    "url": "http://www.isibang.ac.in/Tender_Notifications/Corrigendum.pdf",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ISI Bangalore",
+    "source_url": "https://www.isibang.ac.in",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:07.455196+00:00"
+  },
+  {
+    "id": "8f95097af70a7ba7a6fab8d158c821be",
+    "title": "Tender Invited through GEM for procurement of Writing Pad Chair at ISIBC",
+    "description": "Tender Invited through GEM for procurement of Writing Pad Chair at ISIBC",
+    "url": "http://www.isibang.ac.in/Tender_Notifications/Chairs.pdf",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ISI Bangalore",
+    "source_url": "https://www.isibang.ac.in",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:07.455236+00:00"
+  },
+  {
+    "id": "03c02361c11ae6dc538863b2f273b497",
+    "title": "Rudrapur, Uttarakhand 1",
+    "description": "Popular locations in this country : Indore, Madhya Pradesh 3 Mumbai, Maharashtra 3 Chennai 3 Bengaluru, Karnataka 3 Sambalpur, Odisha 2 Navi Mumbai, Maharashtra 2 Patiala, Punjab 2 Chennai, Tamil Nadu 2 Jaipur, Rajasthan 2 Mumbai 2 Bhopal, Madhya Pradesh 2 Hyderabad, Telangana 2 Kolkata, West Bengal 1 Noida, UP 1 New Delhi 1 Rudrapur, Uttarakhand 1 Nagercoil, Tamil Nadu 1 Varanasi, Uttar Pradesh …",
+    "url": "https://www.sciencedz.net/en/conferences/l/IN/Rudrapur%2C++Uttarakhand",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ScienceDZ",
+    "source_url": "https://www.sciencedz.net/en/events.php?countryid=IN&topicid=1",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:11.039232+00:00"
+  },
+  {
+    "id": "d59bfffb6aa9beb5b985eb079f3f189f",
+    "title": "Nagercoil, Tamil Nadu 1",
+    "description": "Popular locations in this country : Indore, Madhya Pradesh 3 Mumbai, Maharashtra 3 Chennai 3 Bengaluru, Karnataka 3 Sambalpur, Odisha 2 Navi Mumbai, Maharashtra 2 Patiala, Punjab 2 Chennai, Tamil Nadu 2 Jaipur, Rajasthan 2 Mumbai 2 Bhopal, Madhya Pradesh 2 Hyderabad, Telangana 2 Kolkata, West Bengal 1 Noida, UP 1 New Delhi 1 Rudrapur, Uttarakhand 1 Nagercoil, Tamil Nadu 1 Varanasi, Uttar Pradesh …",
+    "url": "https://www.sciencedz.net/en/conferences/l/IN/Nagercoil%2C++Tamil+Nadu",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ScienceDZ",
+    "source_url": "https://www.sciencedz.net/en/events.php?countryid=IN&topicid=1",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:11.039321+00:00"
+  },
+  {
+    "id": "5a9a83c60696814d7cd85846ef6565ef",
+    "title": "Varanasi, Uttar Pradesh 1",
+    "description": "Popular locations in this country : Indore, Madhya Pradesh 3 Mumbai, Maharashtra 3 Chennai 3 Bengaluru, Karnataka 3 Sambalpur, Odisha 2 Navi Mumbai, Maharashtra 2 Patiala, Punjab 2 Chennai, Tamil Nadu 2 Jaipur, Rajasthan 2 Mumbai 2 Bhopal, Madhya Pradesh 2 Hyderabad, Telangana 2 Kolkata, West Bengal 1 Noida, UP 1 New Delhi 1 Rudrapur, Uttarakhand 1 Nagercoil, Tamil Nadu 1 Varanasi, Uttar Pradesh …",
+    "url": "https://www.sciencedz.net/en/conferences/l/IN/Varanasi%2C++Uttar+Pradesh",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ScienceDZ",
+    "source_url": "https://www.sciencedz.net/en/events.php?countryid=IN&topicid=1",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:11.039411+00:00"
+  },
+  {
+    "id": "9787881331c79a92ac50434af40c8f3b",
+    "title": "Tiruvannamalai, Tamil Nadu 1",
+    "description": "Popular locations in this country : Indore, Madhya Pradesh 3 Mumbai, Maharashtra 3 Chennai 3 Bengaluru, Karnataka 3 Sambalpur, Odisha 2 Navi Mumbai, Maharashtra 2 Patiala, Punjab 2 Chennai, Tamil Nadu 2 Jaipur, Rajasthan 2 Mumbai 2 Bhopal, Madhya Pradesh 2 Hyderabad, Telangana 2 Kolkata, West Bengal 1 Noida, UP 1 New Delhi 1 Rudrapur, Uttarakhand 1 Nagercoil, Tamil Nadu 1 Varanasi, Uttar Pradesh …",
+    "url": "https://www.sciencedz.net/en/conferences/l/IN/Tiruvannamalai%2C++Tamil+Nadu",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ScienceDZ",
+    "source_url": "https://www.sciencedz.net/en/events.php?countryid=IN&topicid=1",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:11.039496+00:00"
+  },
+  {
+    "id": "836c65109fc15518c76a20d4583b0cb7",
+    "title": "International Conference on New Perspectives in Advanced Engineering Applications",
+    "description": "International Conference on New Perspectives in Advanced Engineering Applications ICNPAEA",
+    "url": "https://www.allconferencealert.com/conference/new-perspectives-in-advanced-engineering-applications-davao-city-philippines-jan-2027-3222369",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert Com",
+    "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:16.173090+00:00"
+  },
+  {
+    "id": "bacb73dfc883e8620f8755c94fc8a4e3",
+    "title": "FABCON – Microsoft Fabric Community Conference",
+    "description": "FABCON – Microsoft Fabric Community Conference",
+    "url": "https://fabriccon.com",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "BigEvent",
+    "source_url": "https://bigevent.io/events/category/data-science/",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:19.922451+00:00"
+  },
+  {
+    "id": "7a3b8297dd13fa5a99eef6cb9d27fa25",
+    "title": "DATA & AI Tech Summit",
+    "description": "DATA & AI Tech Summit",
+    "url": "https://dataiwarsaw.tech/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "BigEvent",
+    "source_url": "https://bigevent.io/events/category/data-science/",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:19.922648+00:00"
+  },
+  {
+    "id": "ea20424d5276a656e9982a210d109845",
+    "title": "Global ISI Events",
+    "description": "Global ISI Events",
+    "url": "https://www.isi-web.org/index%2ephp/Global-ISI-Events",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ISI",
+    "source_url": "https://www.isi-web.org",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:28.356603+00:00"
+  },
+  {
+    "id": "26bc4ebe846719545b53e2b06b615235",
+    "title": "Capacity Development",
+    "description": "Capacity Development",
+    "url": "https://www.isi-web.org/index%2ephp/capacity-development",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ISI",
+    "source_url": "https://www.isi-web.org",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:28.356622+00:00"
+  },
+  {
+    "id": "b6f5bdceb1c49ff189da77c775dde9ee",
+    "title": "Webinars, Courses & Workshops",
+    "description": "Webinars, Courses & Workshops",
+    "url": "https://www.isi-web.org/index%2ephp/webinars-courses-workshops",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "ISI",
+    "source_url": "https://www.isi-web.org",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:28.356679+00:00"
+  },
+  {
+    "id": "8bac2e320c56266701ad8d14ef9dc355",
+    "title": "Awards & Prizes",
+    "description": "Awards & Prizes",
+    "url": "https://www.isi-web.org/index%2ephp/awards-prizes",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Fellowship / Award",
+    "source_name": "ISI",
+    "source_url": "https://www.isi-web.org",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:28.356696+00:00"
+  },
+  {
+    "id": "34af79e1347c765dd611404f02ee3f97",
+    "title": "Scientific Journals",
+    "description": "Scientific Journals",
+    "url": "https://www.isi-web.org/index%2ephp/scientific-journals",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ISI",
+    "source_url": "https://www.isi-web.org",
+    "is_new": true,
+    "scraped_at": "2026-12-08T11:06:28.356715+00:00"
   }
 ]
