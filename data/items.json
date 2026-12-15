@@ -11,7 +11,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:38:36.437219+00:00"
+    "scraped_at": "2026-12-15T19:43:29.380055+00:00"
   },
   {
     "id": "ceda61484e2b3e073cb8a9b15c2e55f8",
@@ -25,7 +25,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:38:36.436497+00:00"
+    "scraped_at": "2026-12-15T19:43:29.379316+00:00"
   },
   {
     "id": "1cef7f99ebcd0e1950f63ec03502aa1d",
@@ -39,7 +39,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:20.137084+00:00"
+    "scraped_at": "2026-12-15T19:45:08.981097+00:00"
   },
   {
     "id": "52904ed4a5ceb9e8190cf67b4a2a5adf",
@@ -53,7 +53,7 @@
     "source_name": "Ramanujan Math Society",
     "source_url": "https://www.ramanujanmathsociety.org/",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:39:53.044220+00:00"
+    "scraped_at": "2026-12-15T19:44:42.548429+00:00"
   },
   {
     "id": "45fe337cb4030ce69caa20cc0c288687",
@@ -67,7 +67,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:20.136835+00:00"
+    "scraped_at": "2026-12-15T19:45:08.980841+00:00"
   },
   {
     "id": "e84b6044d31bd9547e11888b7fc4d589",
@@ -81,7 +81,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:38:36.436127+00:00"
+    "scraped_at": "2026-12-15T19:43:29.378942+00:00"
   },
   {
     "id": "37e1dd1ca28c4f4cbfa52793335fb259",
@@ -95,7 +95,7 @@
     "source_name": "HBCSE Olympiads",
     "source_url": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2025-2026/",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:15.468068+00:00"
+    "scraped_at": "2026-12-15T19:45:04.901597+00:00"
   },
   {
     "id": "540990b5464d8763cb8354334ce03ea6",
@@ -109,7 +109,7 @@
     "source_name": "IMU",
     "source_url": "https://www.mathunion.org",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:46.937730+00:00"
+    "scraped_at": "2026-12-15T19:45:35.173931+00:00"
   },
   {
     "id": "967b00b2c4b3c2d7c92e1a7eb4a918bc",
@@ -123,35 +123,35 @@
     "source_name": "IASC-ISI",
     "source_url": "https://iasc-isi.org/",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:05.244917+00:00"
+    "scraped_at": "2026-12-15T19:44:53.361699+00:00"
   },
   {
-    "id": "3e63c233f5b96f4a23090ffe8c7b85cf",
+    "id": "e9cded5d2d79d3f4a31d29d1f3d2d47f",
     "title": "July 24, 2026 Former IMO Contestants Among the 2026 Fields Medalists",
     "description": "July 24, 2026 Former IMO Contestants Among the 2026 Fields Medalists July 20, 2026 IMO 2026 Concludes in Shanghai",
-    "url": "https://www.imo-official.org/news/former-imo-contestants-among-2026-fields-medalists/",
+    "url": "https://imof.co/news/former-imo-contestants-among-2026-fields-medalists/",
     "deadline": "2026-07-24",
     "event_date": "2026-07-24",
     "location": "World",
     "category": "Workshop / School",
-    "source_name": "IMO Official",
-    "source_url": "https://www.imo-official.org",
+    "source_name": "IMO Foundation",
+    "source_url": "https://imof.co",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:46.696183+00:00"
+    "scraped_at": "2026-12-15T19:45:34.913510+00:00"
   },
   {
-    "id": "ec59ac4b766d6787f3f3c585a08697a3",
+    "id": "d565f9b56ed0c98ce9c7d22ba3f252cd",
     "title": "July 20, 2026 IMO 2026 Concludes in Shanghai",
     "description": "July 24, 2026 Former IMO Contestants Among the 2026 Fields Medalists July 20, 2026 IMO 2026 Concludes in Shanghai",
-    "url": "https://www.imo-official.org/news/imo-2026-concludes-in-shanghai/",
+    "url": "https://imof.co/news/imo-2026-concludes-in-shanghai/",
     "deadline": "2026-07-24",
     "event_date": "2026-07-24",
     "location": "World",
     "category": "Workshop / School",
-    "source_name": "IMO Official",
-    "source_url": "https://www.imo-official.org",
+    "source_name": "IMO Foundation",
+    "source_url": "https://imof.co",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:46.696265+00:00"
+    "scraped_at": "2026-12-15T19:45:34.913600+00:00"
   },
   {
     "id": "296cd4ad57d3d59a9f338540f88828bc",
@@ -165,7 +165,7 @@
     "source_name": "ICM 2026",
     "source_url": "https://www.mathunion.org/icm/icm-2026",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:43.577497+00:00"
+    "scraped_at": "2026-12-15T19:45:33.564702+00:00"
   },
   {
     "id": "77377557319f98ea836823b981d37c1e",
@@ -179,7 +179,7 @@
     "source_name": "Mathseon Notifications",
     "source_url": "https://mathseon.in/notifications/",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:38:34.947404+00:00"
+    "scraped_at": "2026-12-15T19:43:27.989435+00:00"
   },
   {
     "id": "567308212ab9427b3af5275861080f48",
@@ -193,7 +193,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:38:36.435962+00:00"
+    "scraped_at": "2026-12-15T19:43:29.378764+00:00"
   },
   {
     "id": "cb128183bda3fcef627c26ccc6a39d59",
@@ -207,7 +207,21 @@
     "source_name": "P Kalika",
     "source_url": "https://pkalika.in/webinars-workshop-conference/",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:38:35.053272+00:00"
+    "scraped_at": "2026-12-15T19:43:28.219960+00:00"
+  },
+  {
+    "id": "27277a49db89bf53ed6ddf74b6d18981",
+    "title": "Six Math Essentials: An Evening with Fields Medalist Terence Tao",
+    "description": "“Six Math Essentials: An Evening with Fields Medalist Terence Tao“, The Linda Hall: Science Library & Arboretum, Kansas City, December 3, 2026.",
+    "url": "https://www.youtube.com/watch?v=lZ243NuKBHs",
+    "deadline": "2026-12-03",
+    "event_date": "2026-12-03",
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596707+00:00"
   },
   {
     "id": "9b6d9b316d14ebdb3e3b28a65b523341",
@@ -221,7 +235,49 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:06.911779+00:00"
+    "scraped_at": "2026-12-15T19:44:54.133428+00:00"
+  },
+  {
+    "id": "4519c8c1b3d9dbbb7e9c961f8f0fdccd",
+    "title": "The International Conference scheduled for 5–7 December 2026 has been postponed due to unavoidable circumstances. The revised dates will be announced soon. We regret the inconvenience caused.",
+    "description": "The International Conference scheduled for 5–7 December 2026 has been postponed due to unavoidable circumstances. The revised dates will be announced soon. We regret the inconvenience caused. |",
+    "url": "https://www.imsaindia.org/Upload/20261117_073213.jpg",
+    "deadline": "2026-12-07",
+    "event_date": "2026-12-07",
+    "location": "India",
+    "category": "Conference",
+    "source_name": "IMSA India",
+    "source_url": "https://www.imsaindia.org/",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:01.926592+00:00"
+  },
+  {
+    "id": "23b8e84f864c48e67097bb340fa73d42",
+    "title": "Reading the negative answer to the invariant subspace problem",
+    "description": "“Reading the negative answer to the invariant subspace problem“, from my personal Youtube channel, Dec 7, 2026.",
+    "url": "https://www.youtube.com/watch?v=uMrZxpr8gWE",
+    "deadline": "2026-12-07",
+    "event_date": "2026-12-07",
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596797+00:00"
+  },
+  {
+    "id": "2a08c4941bd7ea85c5c3ee711f79a275",
+    "title": "The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail",
+    "description": "“The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail“, interview with Ronny Chieng, The Daily Show, December 9, 2026.",
+    "url": "https://www.youtube.com/watch?v=-txeHOqo4_Y",
+    "deadline": "2026-12-09",
+    "event_date": "2026-12-09",
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596882+00:00"
   },
   {
     "id": "40ae66a196e99e43d001d9bca5b2bb51",
@@ -235,63 +291,21 @@
     "source_name": "Stanford Vakil Conf List",
     "source_url": "https://math.stanford.edu/~vakil/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-14T14:40:06.911963+00:00"
+    "scraped_at": "2026-12-15T19:44:54.133618+00:00"
   },
   {
-    "id": "cc4c480b796697e3778bc48698db925b",
-    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
-    "description": "Find upcoming Mathematics conferences in India from 13 December 2026 to 20 August 2027, with a date-wise list to help you explore upcoming events and plan your participation. Highlights of the calendar include International Conference on Applied Science Mathematics and Statistics (ICASMS), held in Mumbai from 1 January 2027, International Conference on Mathematical, Physics, and Dynamics (ICMPD),…",
-    "url": "https://www.allconferencealert.com/conference/mathematical-physics-and-dynamics-kapurthala-india-jan-2027-3032477",
-    "deadline": "2026-12-13",
-    "event_date": "2026-12-13",
-    "location": "India",
-    "category": "Workshop / School",
-    "source_name": "AllConferenceAlert India Math",
-    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-12T14:58:19.809331+00:00"
-  },
-  {
-    "id": "f6fd94108374385aea9742ae28773604",
-    "title": "International Conference on Mathematics, Statistics and Applied Science (ICMSA)",
-    "description": "Find upcoming Mathematics conferences in India from 13 December 2026 to 20 August 2027, with a date-wise list to help you explore upcoming events and plan your participation. Highlights of the calendar include International Conference on Applied Science Mathematics and Statistics (ICASMS), held in Mumbai from 1 January 2027, International Conference on Mathematical, Physics, and Dynamics (ICMPD),…",
-    "url": "https://www.allconferencealert.com/conference/mathematics-statistics-and-applied-science-mumbai-india-jan-2027-3176783",
-    "deadline": "2026-12-13",
-    "event_date": "2026-12-13",
-    "location": "India",
-    "category": "Workshop / School",
-    "source_name": "AllConferenceAlert India Math",
-    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-12T14:58:19.809406+00:00"
-  },
-  {
-    "id": "128e8bca09b4f98e67bf674e89a4042a",
-    "title": "2026 1st Odisha AI Conference",
-    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 13 December 2026 to the end of 2027. Featured upcoming international conferences in India include 2026 1st Odisha AI Conference in Bhubaneswar on 19 December 2026, The 15th Structural Engineering Convention an international conference in Hyderabad on 20 December, and 11th International Conference on Research Int…",
-    "url": "https://www.allconferencealert.com/conference/2026-1st-odisha-ai-conference-bhubaneswar-india-dec-2026-3138102",
-    "deadline": "2026-12-13",
-    "event_date": "2026-12-13",
-    "location": "India",
+    "id": "9ad41ce2967a2bcf660540de773478cb",
+    "title": "Is the Human Mind Ceding Center Stage?",
+    "description": "“Is the Human Mind Ceding Center Stage?“, in conversation with Brian Greene, World Science Festival, December 11, 2026. (recorded, Nov 15, 2026).",
+    "url": "https://www.youtube.com/watch?v=yANot0ZsjvQ",
+    "deadline": "2026-12-11",
+    "event_date": "2026-12-11",
+    "location": "World",
     "category": "Conference",
-    "source_name": "AllConferenceAlert India Stat",
-    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-12T14:58:20.959923+00:00"
-  },
-  {
-    "id": "2e752925c7f747b2a3606c90bd93174b",
-    "title": "The 15th Structural Engineering Convention an international conference",
-    "description": "Explore upcoming international conferences in India for 2026 and 2027, scheduled from 13 December 2026 to the end of 2027. Featured upcoming international conferences in India include 2026 1st Odisha AI Conference in Bhubaneswar on 19 December 2026, The 15th Structural Engineering Convention an international conference in Hyderabad on 20 December, and 11th International Conference on Research Int…",
-    "url": "https://www.allconferencealert.com/conference/the-15th-structural-engineering-convention-an-international-conference-hyderabad-india-dec-2026-3024026",
-    "deadline": "2026-12-13",
-    "event_date": "2026-12-13",
-    "location": "India",
-    "category": "Conference",
-    "source_name": "AllConferenceAlert India Stat",
-    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-12T14:58:20.960486+00:00"
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596967+00:00"
   },
   {
     "id": "f1ca1eb7c8b5427121a2b1932fa04425",
@@ -402,7 +416,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:57.788713+00:00"
   },
   {
@@ -416,7 +430,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:57.788824+00:00"
   },
   {
@@ -430,7 +444,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:59.394011+00:00"
   },
   {
@@ -444,7 +458,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Stat",
     "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:59.394113+00:00"
   },
   {
@@ -532,6 +546,20 @@
     "scraped_at": "2026-12-10T14:42:54.495364+00:00"
   },
   {
+    "id": "6fe25d4b468310914c41482601651b4c",
+    "title": "2027 11TH INTERNATIONAL CONFERENCE ON SIGNAL PROCESSING AND COMMUNICATION",
+    "description": "Major upcoming conferences include 2026 International Conference on Societal Intelligence and Smart Communities in Noida on 26 December 2026, INTERNATIONAL CONFERENCE ON ARTIFICIAL INTELLIGENCE AND EMERGING TECHNOLOGIES in Bhubaneswar on 13 January 2027, and 2027 11TH INTERNATIONAL CONFERENCE ON SIGNAL PROCESSING AND COMMUNICATION in Noida on 14 January. Offered by universities or established sci…",
+    "url": "https://www.allconferencealert.com/conference/signal-processing-and-communication-noida-india-jan-2027-3253363",
+    "deadline": "2026-12-26",
+    "event_date": "2026-12-26",
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:53.550000+00:00"
+  },
+  {
     "id": "f0d456e213ad738c27c0f43a313aa231",
     "title": "ð» Online Exam (Direct Students): 27-12-2026 â View Details",
     "description": "ð» Online Exam (Direct Students): 27-12-2026 â View Details",
@@ -572,6 +600,62 @@
     "source_url": "https://www.unifiedcouncil.com",
     "is_new": false,
     "scraped_at": "2026-11-19T07:45:41.290429+00:00"
+  },
+  {
+    "id": "06f1e558d10e6992a22b755d3ba080e5",
+    "title": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "description": "Some major upcoming Mathematics events include International Conference on Mathematics Education and Computational Reasoning (ICMECR) (Kaunas, Lithuania, 3–4 Jan 2027), International Conference on Applied Science Mathematics and Statistics (ICASMS) (Kollam, India, 4–5 Jan 2027), and International Conference on Applied Physics and Mathematics (ICAPM) (Port Louis, Mauritius, 22–23 Dec 2026).",
+    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-kollam-india-jan-2027-3174640",
+    "deadline": "2027-01-04",
+    "event_date": "2027-01-04",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.919896+00:00"
+  },
+  {
+    "id": "518c6be5881d9e8699340a9db6cecb25",
+    "title": "International Conference on Applied Physics and Mathematics (ICAPM)",
+    "description": "Some major upcoming Mathematics events include International Conference on Mathematics Education and Computational Reasoning (ICMECR) (Kaunas, Lithuania, 3–4 Jan 2027), International Conference on Applied Science Mathematics and Statistics (ICASMS) (Kollam, India, 4–5 Jan 2027), and International Conference on Applied Physics and Mathematics (ICAPM) (Port Louis, Mauritius, 22–23 Dec 2026).",
+    "url": "https://www.allconferencealert.com/conference/applied-physics-and-mathematics-port-louis-mauritius-dec-2026-1920989",
+    "deadline": "2027-01-04",
+    "event_date": "2027-01-04",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.919995+00:00"
+  },
+  {
+    "id": "1e01e2354c341c2d2f75d7af5427ba1d",
+    "title": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "description": "Find upcoming Mathematics conferences in India for 2026 and 2027, with call for papers and abstract deadlines for each event. Key upcoming Mathematics conferences include International Conference on Applied Science Mathematics and Statistics (ICASMS), held in jodhpur from 5 January 2027, International Conference on Mathematics, Statistics and Applied Science (ICMSA), held in Lakshadweep from 5 Ja…",
+    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-jodhpur-india-jan-2027-3174658",
+    "deadline": "2027-01-05",
+    "event_date": "2027-01-05",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.211531+00:00"
+  },
+  {
+    "id": "2f65b43ee117f5781d1ad1f087672daa",
+    "title": "International Conference on Mathematics, Statistics and Applied Science (ICMSA)",
+    "description": "Find upcoming Mathematics conferences in India for 2026 and 2027, with call for papers and abstract deadlines for each event. Key upcoming Mathematics conferences include International Conference on Applied Science Mathematics and Statistics (ICASMS), held in jodhpur from 5 January 2027, International Conference on Mathematics, Statistics and Applied Science (ICMSA), held in Lakshadweep from 5 Ja…",
+    "url": "https://www.allconferencealert.com/conference/mathematics-statistics-and-applied-science-lakshadweep-india-jan-2027-3176797",
+    "deadline": "2027-01-05",
+    "event_date": "2027-01-05",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.211654+00:00"
   },
   {
     "id": "c1b5b102ec90a88d7da4f60454b1d15e",
@@ -840,6 +924,20 @@
     "scraped_at": "2026-12-04T01:18:23.412137+00:00"
   },
   {
+    "id": "403caafd3a9c8f1430c0aae91d1b3af6",
+    "title": "International Conference on STEM Education and Applied Mathematical Modeling (ICSEAMM)",
+    "description": "Some major upcoming Applied Mathematics events include International Conference on STEM Education and Applied Mathematical Modeling (ICSEAMM) (Medina, Saudi Arabia, 23–24 Feb 2027), International Conference on Applied Mathematics and Computer Sciences (ICAMCS) (Boston, USA, 29 Dec 2026), and International Conference on Engineering Sciences and Applied Mathematics (ICESAM) (Malacca, Malaysia, 3–4 …",
+    "url": "https://www.allconferencealert.com/conference/stem-education-and-applied-mathematical-modeling-medina-saudi-arabia-feb-2027-3239596",
+    "deadline": "2027-02-24",
+    "event_date": "2027-02-24",
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert Com",
+    "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:21.716188+00:00"
+  },
+  {
     "id": "3ce1bb714e265de689fe56c38dcf9670",
     "title": "Global Research Conference on Data Mining, Computational Statistics, and Predictive Intelligence (GRCDMCSPI)",
     "description": "Global Research Conference on Data Mining, Computational Statistics, and Predictive Intelligence (GRCDMCSPI) 25 Feb 2027 Khon Kaen, Thailand added yesterday",
@@ -952,6 +1050,20 @@
     "scraped_at": "2026-12-02T21:49:56.400568+00:00"
   },
   {
+    "id": "bdef2e3d8512d62426330626998cc4a6",
+    "title": "International Conference on Big Data Pipelines and Computational Statistics (ICBDPCS)",
+    "description": "Some major upcoming Statistics events include International Conference on Big Data Pipelines and Computational Statistics (ICBDPCS) (Larissa, Greece, 18–19 Mar 2027), International Conference on Applied Science Mathematics and Statistics (ICASMS) (Kollam, India, 4–5 Jan 2027), and International Conference on Mathematics, Statistics and Applied Science (ICMSA) (Bern, Switzerland, 9 Jan 2027).",
+    "url": "https://www.allconferencealert.com/conference/big-data-pipelines-and-computational-statistics-larissa-greece-mar-2027-3241130",
+    "deadline": "2027-03-19",
+    "event_date": "2027-03-19",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Stat",
+    "source_url": "https://www.allconferencealert.com/statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:48.112937+00:00"
+  },
+  {
     "id": "2a242bd18ed199fdcf7abc17a5e79111",
     "title": "23 Mar 2027 - 25 Mar 2027 5th IFC workshop on \"Data science in central banking\" Istanbul, Türkiye",
     "description": "23 Mar 2027 - 25 Mar 2027 5th IFC workshop on \"Data science in central banking\" Istanbul, Türkiye",
@@ -1046,7 +1158,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:58.955742+00:00"
   },
   {
@@ -114740,7 +114852,7 @@
     "category": "Conference",
     "source_name": "ResearchSeminars.org",
     "source_url": "https://researchseminars.org/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:48.151677+00:00"
   },
   {
@@ -114754,7 +114866,7 @@
     "category": "Conference",
     "source_name": "ResearchSeminars.org",
     "source_url": "https://researchseminars.org/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:48.152257+00:00"
   },
   {
@@ -114768,7 +114880,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:57.789778+00:00"
   },
   {
@@ -114782,7 +114894,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:57.789808+00:00"
   },
   {
@@ -114796,7 +114908,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:57.789835+00:00"
   },
   {
@@ -114810,7 +114922,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:57.789863+00:00"
   },
   {
@@ -114824,7 +114936,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:57.789975+00:00"
   },
   {
@@ -114838,7 +114950,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert India Math",
     "source_url": "https://www.allconferencealert.com/india/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:38:57.790176+00:00"
   },
   {
@@ -114852,7 +114964,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:01.877844+00:00"
   },
   {
@@ -114866,7 +114978,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:01.878146+00:00"
   },
   {
@@ -114880,7 +114992,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:01.878293+00:00"
   },
   {
@@ -114894,7 +115006,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:01.878784+00:00"
   },
   {
@@ -114908,7 +115020,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:01.878934+00:00"
   },
   {
@@ -114922,7 +115034,7 @@
     "category": "Workshop / School",
     "source_name": "Conference Alerts India Stat",
     "source_url": "https://www.conferencealerts.in/india/statistics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:03.746637+00:00"
   },
   {
@@ -114936,7 +115048,7 @@
     "category": "Workshop / School",
     "source_name": "Conference Alerts India Stat",
     "source_url": "https://www.conferencealerts.in/india/statistics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:03.746802+00:00"
   },
   {
@@ -114950,7 +115062,7 @@
     "category": "Workshop / School",
     "source_name": "Conference Alerts India Stat",
     "source_url": "https://www.conferencealerts.in/india/statistics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:03.746954+00:00"
   },
   {
@@ -114964,7 +115076,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:57.150091+00:00"
   },
   {
@@ -114978,7 +115090,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:57.150118+00:00"
   },
   {
@@ -114992,7 +115104,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:57.150305+00:00"
   },
   {
@@ -115006,7 +115118,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:57.150596+00:00"
   },
   {
@@ -115020,7 +115132,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:57.150686+00:00"
   },
   {
@@ -115034,7 +115146,7 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:58.954928+00:00"
   },
   {
@@ -115048,7 +115160,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:58.955509+00:00"
   },
   {
@@ -115062,7 +115174,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:58.955538+00:00"
   },
   {
@@ -115076,7 +115188,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:39:58.955620+00:00"
   },
   {
@@ -115090,7 +115202,7 @@
     "category": "Conference",
     "source_name": "Tryolabs AI Conf",
     "source_url": "https://tryolabs.com/blog/machine-learning-deep-learning-conferences",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:07.427321+00:00"
   },
   {
@@ -115104,7 +115216,7 @@
     "category": "Conference",
     "source_name": "Tryolabs AI Conf",
     "source_url": "https://tryolabs.com/blog/machine-learning-deep-learning-conferences",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:07.427352+00:00"
   },
   {
@@ -115118,7 +115230,7 @@
     "category": "Conference",
     "source_name": "WikiCFP Machine Learning",
     "source_url": "http://www.wikicfp.com/cfp/call?conference=machine+learning",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:09.804778+00:00"
   },
   {
@@ -115132,7 +115244,7 @@
     "category": "Conference",
     "source_name": "WikiCFP Machine Learning",
     "source_url": "http://www.wikicfp.com/cfp/call?conference=machine+learning",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:09.804800+00:00"
   },
   {
@@ -115146,7 +115258,7 @@
     "category": "Conference",
     "source_name": "WikiCFP Machine Learning",
     "source_url": "http://www.wikicfp.com/cfp/call?conference=machine+learning",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:09.804862+00:00"
   },
   {
@@ -115160,7 +115272,7 @@
     "category": "Conference",
     "source_name": "ISI Bangalore",
     "source_url": "https://www.isibang.ac.in",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:24.860284+00:00"
   },
   {
@@ -115174,7 +115286,7 @@
     "category": "Exam / Notification",
     "source_name": "NBHM Scholarships",
     "source_url": "https://www.imsc.res.in/~nbhm",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:29.891018+00:00"
   },
   {
@@ -115188,7 +115300,7 @@
     "category": "Conference",
     "source_name": "NBHM Scholarships",
     "source_url": "https://www.imsc.res.in/~nbhm",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:29.891051+00:00"
   },
   {
@@ -115202,7 +115314,7 @@
     "category": "Conference",
     "source_name": "NBHM Scholarships",
     "source_url": "https://www.imsc.res.in/~nbhm",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:29.891164+00:00"
   },
   {
@@ -115216,7 +115328,7 @@
     "category": "Conference",
     "source_name": "NBHM Scholarships",
     "source_url": "https://www.imsc.res.in/~nbhm",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:29.891184+00:00"
   },
   {
@@ -115230,7 +115342,7 @@
     "category": "Conference",
     "source_name": "NBHM Scholarships",
     "source_url": "https://www.imsc.res.in/~nbhm",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:29.891255+00:00"
   },
   {
@@ -115244,7 +115356,7 @@
     "category": "Conference",
     "source_name": "NBHM Scholarships",
     "source_url": "https://www.imsc.res.in/~nbhm",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:29.891275+00:00"
   },
   {
@@ -115258,7 +115370,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.796566+00:00"
   },
   {
@@ -115272,7 +115384,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.796679+00:00"
   },
   {
@@ -115286,7 +115398,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.796745+00:00"
   },
   {
@@ -115300,7 +115412,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.796769+00:00"
   },
   {
@@ -115314,7 +115426,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.796793+00:00"
   },
   {
@@ -115328,7 +115440,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.796869+00:00"
   },
   {
@@ -115342,7 +115454,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.796896+00:00"
   },
   {
@@ -115356,7 +115468,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.796924+00:00"
   },
   {
@@ -115370,7 +115482,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.796981+00:00"
   },
   {
@@ -115384,7 +115496,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797014+00:00"
   },
   {
@@ -115398,7 +115510,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797049+00:00"
   },
   {
@@ -115412,7 +115524,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797082+00:00"
   },
   {
@@ -115426,7 +115538,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797175+00:00"
   },
   {
@@ -115440,7 +115552,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797314+00:00"
   },
   {
@@ -115454,7 +115566,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797364+00:00"
   },
   {
@@ -115468,7 +115580,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797406+00:00"
   },
   {
@@ -115482,7 +115594,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797517+00:00"
   },
   {
@@ -115496,7 +115608,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797641+00:00"
   },
   {
@@ -115510,7 +115622,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797674+00:00"
   },
   {
@@ -115524,7 +115636,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797706+00:00"
   },
   {
@@ -115538,7 +115650,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797739+00:00"
   },
   {
@@ -115552,7 +115664,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797769+00:00"
   },
   {
@@ -115566,7 +115678,539 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-14T14:40:41.797816+00:00"
+  },
+  {
+    "id": "a1a46c601fb8750e07370668d5277b28",
+    "title": "Non-Archimedean methods in complex geometry",
+    "description": "Non-Archimedean methods in complex geometry",
+    "url": "https://aimath.org/workshops/nonarchcomplex-1436/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AIM Workshops",
+    "source_url": "https://aimath.org/workshops/upcoming/",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:29.636699+00:00"
+  },
+  {
+    "id": "206519f0da9ae360f7e6357122728d6f",
+    "title": "DinAmicI: Another Internet Seminar",
+    "description": "DinAmicI: Another Internet Seminar",
+    "url": "https://researchseminars.org/seminar/DinAmicI",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Exam / Notification",
+    "source_name": "ResearchSeminars.org",
+    "source_url": "https://researchseminars.org/",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:41.912896+00:00"
+  },
+  {
+    "id": "c1bfab45f836797d173058b7ca88be57",
+    "title": "Anastasia Doikou",
+    "description": "Anastasia Doikou",
+    "url": "https://sites.google.com/view/anastasiadoikou",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ResearchSeminars.org",
+    "source_url": "https://researchseminars.org/",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:41.913631+00:00"
+  },
+  {
+    "id": "df870c24869438564adbeb288119b0ef",
+    "title": "Mykola Khrypchenko",
+    "description": "Mykola Khrypchenko",
+    "url": "https://busca-cv-lattes.cnpq.br/curriculo/5099276978671255",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ResearchSeminars.org",
+    "source_url": "https://researchseminars.org/",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:41.913730+00:00"
+  },
+  {
+    "id": "909e6c3084303c6eb71bdbfb6480dcd7",
+    "title": "Computer Science",
+    "description": "Many of these events also cover Computer Science, Computational Science, Data Science, Artificial Intelligence, Applied Mathematics, Engineering, Quantum Computing, and Optimization Theory.",
+    "url": "https://www.allconferencealert.com/india/computer-science",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.211863+00:00"
+  },
+  {
+    "id": "624ee122b70419a79e904ed695286227",
+    "title": "Computational Science",
+    "description": "Many of these events also cover Computer Science, Computational Science, Data Science, Artificial Intelligence, Applied Mathematics, Engineering, Quantum Computing, and Optimization Theory.",
+    "url": "https://www.allconferencealert.com/india/computational-science",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.211903+00:00"
+  },
+  {
+    "id": "2ae9c751689fb339fe99deaf5bb536ff",
+    "title": "Artificial Intelligence",
+    "description": "Many of these events also cover Computer Science, Computational Science, Data Science, Artificial Intelligence, Applied Mathematics, Engineering, Quantum Computing, and Optimization Theory.",
+    "url": "https://www.allconferencealert.com/india/artificial-intelligence",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.211994+00:00"
+  },
+  {
+    "id": "111280f4c9757964d9aed7f9094a2503",
+    "title": "Applied Mathematics",
+    "description": "Many of these events also cover Computer Science, Computational Science, Data Science, Artificial Intelligence, Applied Mathematics, Engineering, Quantum Computing, and Optimization Theory.",
+    "url": "https://www.allconferencealert.com/india/applied-mathematics",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.212036+00:00"
+  },
+  {
+    "id": "814a01f549deabcba9a41b65396a1206",
+    "title": "Quantum Computing",
+    "description": "Many of these events also cover Computer Science, Computational Science, Data Science, Artificial Intelligence, Applied Mathematics, Engineering, Quantum Computing, and Optimization Theory.",
+    "url": "https://www.allconferencealert.com/india/quantum-computing",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.212116+00:00"
+  },
+  {
+    "id": "0fb890365bc3a03a97324ab84ad3cff3",
+    "title": "Mathematics conferences in Asia",
+    "description": "Mathematics conferences also take place in Japan, Thailand, Malaysia, and China. You can also see all international conferences in India, Mathematics conferences worldwide, and Mathematics conferences in Asia.",
+    "url": "https://www.allconferencealert.com/asia/mathematics",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.212340+00:00"
+  },
+  {
+    "id": "1d88946e255bfdb2378ca9569f417ce3",
+    "title": "International Conference on Applied Science Mathematics and Statistics",
+    "description": "International Conference on Applied Science Mathematics and Statistics ICASMS",
+    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-kottayam-india-dec-2026-2567157",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.213184+00:00"
+  },
+  {
+    "id": "d37097771838f35f83c3af0ba813679a",
+    "title": "International conference on Applied Science Mathematics and Statistics",
+    "description": "International conference on Applied Science Mathematics and Statistics ICASMS",
+    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-thrissur-india-dec-2026-2556043",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.213216+00:00"
+  },
+  {
+    "id": "e81a51cb98f58ff8ef164f9e2bcdedc9",
+    "title": "International Conference on Mathematical, Physics, and Dynamics",
+    "description": "International Conference on Mathematical, Physics, and Dynamics ICMPD",
+    "url": "https://www.allconferencealert.com/conference/mathematical-physics-and-dynamics-ranipet-india-dec-2026-2532443",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Math",
+    "source_url": "https://www.allconferencealert.com/india/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:52.213248+00:00"
+  },
+  {
+    "id": "d6568dc282cfce666840a5c6fffc2705",
+    "title": "Sustainable Development",
+    "description": "The most listed subjects are Computer Science, Artificial Intelligence, Engineering, Sustainable Development, Data Science, Digital Transformation, Machine Learning, Health, Public Health, and Technology.",
+    "url": "https://www.allconferencealert.com/india/sustainable-development",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:53.550313+00:00"
+  },
+  {
+    "id": "6abd03be00b49137e4ab34274fb73558",
+    "title": "Digital Transformation",
+    "description": "The most listed subjects are Computer Science, Artificial Intelligence, Engineering, Sustainable Development, Data Science, Digital Transformation, Machine Learning, Health, Public Health, and Technology.",
+    "url": "https://www.allconferencealert.com/india/digital-transformation",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:53.550394+00:00"
+  },
+  {
+    "id": "a0be625d11055a8650f031fd4c472413",
+    "title": "Machine Learning",
+    "description": "The most listed subjects are Computer Science, Artificial Intelligence, Engineering, Sustainable Development, Data Science, Digital Transformation, Machine Learning, Health, Public Health, and Technology.",
+    "url": "https://www.allconferencealert.com/india/machine-learning",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:53.550434+00:00"
+  },
+  {
+    "id": "a794b08e33735a8b85f258c231bbb5c4",
+    "title": "conferences in Asia",
+    "description": "Japan, Thailand, Malaysia, and Indonesia also host international conferences. If you'd like to explore more, browse conferences in Asia.",
+    "url": "https://www.allconferencealert.com/asia",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert India Stat",
+    "source_url": "https://www.allconferencealert.com/india/mathematics-and-statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:53.550656+00:00"
+  },
+  {
+    "id": "8b0c0a4b9cc4eb131175ffce1c0bfc2b",
+    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "description": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "url": "https://www.conferencealerts.in/event/icmpd-2026-pune-2264574",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Math",
+    "source_url": "https://www.conferencealerts.in/india/mathematics",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:55.757734+00:00"
+  },
+  {
+    "id": "c47f4c294e6756e175f728bcd0057095",
+    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "description": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "url": "https://www.conferencealerts.in/event/icmpd-2026-tiruchengode-2264628",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Math",
+    "source_url": "https://www.conferencealerts.in/india/mathematics",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:43:55.758013+00:00"
+  },
+  {
+    "id": "a780acda9b95fb6deebb7936c5f0f662",
+    "title": "Quantum Computing",
+    "description": "Besides Mathematics events, you can also browse conferences on similar topics such as Computational Science, Applied Mathematics, Quantum Computing, Computer Science, Physics, Engineering, Quantum Engineering, Optimization Theory, Statistics, and Data Science.",
+    "url": "https://www.allconferencealert.com/quantum-computing",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.920271+00:00"
+  },
+  {
+    "id": "7a3b9c7697376336fc36d1be95652fc7",
+    "title": "Quantum Engineering",
+    "description": "Besides Mathematics events, you can also browse conferences on similar topics such as Computational Science, Applied Mathematics, Quantum Computing, Computer Science, Physics, Engineering, Quantum Engineering, Optimization Theory, Statistics, and Data Science.",
+    "url": "https://www.allconferencealert.com/quantum-engineering",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.920422+00:00"
+  },
+  {
+    "id": "c31596eacd05036b3c21f5830754d42d",
+    "title": "Optimization Theory",
+    "description": "Besides Mathematics events, you can also browse conferences on similar topics such as Computational Science, Applied Mathematics, Quantum Computing, Computer Science, Physics, Engineering, Quantum Engineering, Optimization Theory, Statistics, and Data Science.",
+    "url": "https://www.allconferencealert.com/optimization-theory",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.920470+00:00"
+  },
+  {
+    "id": "e11381f684dc4f3a8a6444564b86d275",
+    "title": "international conferences",
+    "description": "Browse more international conferences by topic, country or continent.",
+    "url": "https://www.allconferencealert.com/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.920593+00:00"
+  },
+  {
+    "id": "069901f7f05e86f88604b3e9f048902e",
+    "title": "International Conference on Mathematics, Statistics and Applied Science",
+    "description": "International Conference on Mathematics, Statistics and Applied Science ICMSA",
+    "url": "https://www.allconferencealert.com/conference/mathematics-statistics-and-applied-science-bern-switzerland-dec-2026-2561195",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.921297+00:00"
+  },
+  {
+    "id": "5ba80aa455188f293c665ba3f64c637a",
+    "title": "International conference on Applied Science Mathematics and Statistics",
+    "description": "International conference on Applied Science Mathematics and Statistics ICASMS",
+    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-kobe-japan-dec-2026-2195176",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.921432+00:00"
+  },
+  {
+    "id": "dea95e9e3e4d7ff6f5e21c9cbbb6a435",
+    "title": "International Conference on Applied Physics and Mathematics",
+    "description": "International Conference on Applied Physics and Mathematics ICAPM",
+    "url": "https://www.allconferencealert.com/conference/applied-physics-and-mathematics-copenhagen-denmark-dec-2026-2173027",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.921458+00:00"
+  },
+  {
+    "id": "a069605d8748dc018aa84db0e6733c05",
+    "title": "International Conference on Mathematical Modelling, AI & Applied Sciences",
+    "description": "International Conference on Mathematical Modelling, AI & Applied Sciences ICMMAAS",
+    "url": "https://www.allconferencealert.com/conference/mathematical-modelling-ai-and-applied-sciences-berlin-germany-dec-2026-3011415",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:44:46.921514+00:00"
+  },
+  {
+    "id": "e3c2da7d665418c9465d200a09a4c43c",
+    "title": "Pune, Maharashtra 1",
+    "description": "Popular locations in this country : Chennai 3 Bengaluru, Karnataka 3 Indore, Madhya Pradesh 3 Sambalpur, Odisha 2 Jaipur, Rajasthan 2 Hyderabad, Telangana 2 Mumbai, Maharashtra 2 Bhopal, Madhya Pradesh 2 Patiala, Punjab 2 Bengaluru 1 Pune, Maharashtra 1 Noida, Uttar Pradesh 1 Tirupur, Tamil Nadu 1 Noida, UP 1 Rudrapur, Uttarakhand 1 Navi Mumbai, Maharashtra 1 Cochin, Kerala 1 Jaipur 1 Lucknow, St…",
+    "url": "https://www.sciencedz.net/en/conferences/l/IN/Pune%2C++Maharashtra",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ScienceDZ",
+    "source_url": "https://www.sciencedz.net/en/events.php?countryid=IN&topicid=1",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:16.808923+00:00"
+  },
+  {
+    "id": "eadbd597a19b11f7f6ff556564faff1f",
+    "title": "IMO Competitions",
+    "description": "About IMO IMO Competitions Results Organisation Sponsors News Contact",
+    "url": "https://imof.co/editions/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Exam / Notification",
+    "source_name": "IMO Foundation",
+    "source_url": "https://imof.co",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:34.913034+00:00"
+  },
+  {
+    "id": "eeba1ed16738f7fc481ee6fb62cebad5",
+    "title": "View Edition Info →",
+    "description": "Upcoming IMO 2027 Budapest, Hungary - July 16-26, 2027 View Edition Info →",
+    "url": "https://imof.co/editions/2027/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "IMO Foundation",
+    "source_url": "https://imof.co",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:34.913361+00:00"
+  },
+  {
+    "id": "4f753216307bbdc36fb3e29c0522b951",
+    "title": "invariant subspace problem",
+    "description": "15 December, 2026 in expository, math.FA, paper | Tags: invariant subspace problem, motivated explanation | by Terence Tao | 2 comments",
+    "url": "https://terrytao.wordpress.com/tag/invariant-subspace-problem/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.595941+00:00"
+  },
+  {
+    "id": "5ddc68c41d9aad0d544b37a5ca0acac8",
+    "title": "motivated explanation",
+    "description": "15 December, 2026 in expository, math.FA, paper | Tags: invariant subspace problem, motivated explanation | by Terence Tao | 2 comments",
+    "url": "https://terrytao.wordpress.com/tag/motivated-explanation/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.595982+00:00"
+  },
+  {
+    "id": "836574eaaf6befc8d9e8d00bb499f911",
+    "title": "A motivated explanation of the negative solution to the invariant subspace problem",
+    "description": "I’ve uploaded to the arXiv my paper “A motivated explanation of the negative solution to the invariant subspace problem“. This (somewhat experimental) paper builds upon my recent reading of the AI-generated negative solution to the invariant subspace problem, which I recorded here. The initial AI-generated paper is only five pages long, but very densely written without any motivation provided; it…",
+    "url": "https://arxiv.org/abs/2612.21477",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596239+00:00"
+  },
+  {
+    "id": "9de5d3bc92fa2e712f7ba44e19d68a11",
+    "title": "AI-generated negative solution to the invariant subspace problem",
+    "description": "I’ve uploaded to the arXiv my paper “A motivated explanation of the negative solution to the invariant subspace problem“. This (somewhat experimental) paper builds upon my recent reading of the AI-generated negative solution to the invariant subspace problem, which I recorded here. The initial AI-generated paper is only five pages long, but very densely written without any motivation provided; it…",
+    "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596381+00:00"
+  },
+  {
+    "id": "72f466821e5d17e39a022ae1ade97e8d",
+    "title": "More posts, repositories, interviews",
+    "description": "More posts, repositories, interviews",
+    "url": "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596409+00:00"
+  },
+  {
+    "id": "4617586f207c79676cec2bfdcfce7f7a",
+    "title": "Viewpoint of Optimistic Mathematicians",
+    "description": "Elena Bunina and Alexei Miasnikov, “Viewpoint of Optimistic Mathematicians“",
+    "url": "https://maidenhead.solutions/blog/optimistic-mathematicians/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596499+00:00"
+  },
+  {
+    "id": "8500770c4491d71570f0ef1e26719608",
+    "title": "The future of math",
+    "description": "Frank Calegari, “The future of math“",
+    "url": "https://galoisrepresentations.org/2026/12/12/the-future-of-math/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596523+00:00"
+  },
+  {
+    "id": "ac34358d2b9de2ecd45628c7d1c8d90f",
+    "title": "AI-generated proof commentaries",
+    "description": "“AI-generated proof commentaries“, curated by Sylvia Serfaty",
+    "url": "https://serfatysylvia.github.io/AI-proofs-commentary/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Terence Tao Blog",
+    "source_url": "https://terrytao.wordpress.com",
+    "is_new": true,
+    "scraped_at": "2026-12-15T19:45:44.596550+00:00"
   }
 ]
