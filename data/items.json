@@ -11,7 +11,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:07:09.036631+00:00"
+    "scraped_at": "2026-12-29T07:30:28.559688+00:00"
   },
   {
     "id": "ceda61484e2b3e073cb8a9b15c2e55f8",
@@ -25,7 +25,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:07:09.035474+00:00"
+    "scraped_at": "2026-12-29T07:30:28.558483+00:00"
   },
   {
     "id": "1cef7f99ebcd0e1950f63ec03502aa1d",
@@ -39,7 +39,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:09:20.472476+00:00"
+    "scraped_at": "2026-12-29T07:32:11.585711+00:00"
   },
   {
     "id": "52904ed4a5ceb9e8190cf67b4a2a5adf",
@@ -53,7 +53,7 @@
     "source_name": "Ramanujan Math Society",
     "source_url": "https://www.ramanujanmathsociety.org/",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:08:49.154914+00:00"
+    "scraped_at": "2026-12-29T07:31:46.888114+00:00"
   },
   {
     "id": "45fe337cb4030ce69caa20cc0c288687",
@@ -67,7 +67,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:09:20.472039+00:00"
+    "scraped_at": "2026-12-29T07:32:11.585308+00:00"
   },
   {
     "id": "e84b6044d31bd9547e11888b7fc4d589",
@@ -81,7 +81,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:07:09.034934+00:00"
+    "scraped_at": "2026-12-29T07:30:28.557937+00:00"
   },
   {
     "id": "37e1dd1ca28c4f4cbfa52793335fb259",
@@ -95,7 +95,21 @@
     "source_name": "HBCSE Olympiads",
     "source_url": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2025-2026/",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:09:15.804373+00:00"
+    "scraped_at": "2026-12-29T07:32:07.401171+00:00"
+  },
+  {
+    "id": "540990b5464d8763cb8354334ce03ea6",
+    "title": "Skip to main content",
+    "description": "Skip to main content Site switcher IMU ICMI CDC CoP CWM ICHM InternationalMathematicalUnion IMU Main navigation Organization About Mission Statutes General Assembly IMU Executive Committee IMU Representatives IMU Secretariat IMU Circle IMU News ISC Membership IMU Archive IMU History Membership IMU Membership Members Associate Members Affiliate Members Membership Dues Candidacy for Membership Circ…",
+    "url": "https://www.mathunion.org#main-content",
+    "deadline": "2026-06-01",
+    "event_date": "2026-06-01",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "IMU",
+    "source_url": "https://www.mathunion.org",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:32.272226+00:00"
   },
   {
     "id": "967b00b2c4b3c2d7c92e1a7eb4a918bc",
@@ -109,7 +123,7 @@
     "source_name": "IASC-ISI",
     "source_url": "https://iasc-isi.org/",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:09:01.439188+00:00"
+    "scraped_at": "2026-12-29T07:31:57.567964+00:00"
   },
   {
     "id": "e9cded5d2d79d3f4a31d29d1f3d2d47f",
@@ -123,7 +137,7 @@
     "source_name": "IMO Foundation",
     "source_url": "https://imof.co",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:10:03.284549+00:00"
+    "scraped_at": "2026-12-29T07:32:31.275884+00:00"
   },
   {
     "id": "d565f9b56ed0c98ce9c7d22ba3f252cd",
@@ -137,7 +151,21 @@
     "source_name": "IMO Foundation",
     "source_url": "https://imof.co",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:10:03.284682+00:00"
+    "scraped_at": "2026-12-29T07:32:31.276022+00:00"
+  },
+  {
+    "id": "296cd4ad57d3d59a9f338540f88828bc",
+    "title": "Skip to main content",
+    "description": "Skip to main content Site switcher IMU ICMI CDC CoP CWM ICHM InternationalMathematicalUnion IMU Main navigation Organization About Mission Statutes General Assembly IMU Executive Committee IMU Representatives IMU Secretariat IMU Circle IMU News ISC Membership IMU Archive IMU History Membership IMU Membership Members Associate Members Affiliate Members Membership Dues Candidacy for Membership Circ…",
+    "url": "https://www.mathunion.org/icm/icm-2026#main-content",
+    "deadline": "2026-07-30",
+    "event_date": "2026-07-30",
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "ICM 2026",
+    "source_url": "https://www.mathunion.org/icm/icm-2026",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:30.869497+00:00"
   },
   {
     "id": "77377557319f98ea836823b981d37c1e",
@@ -151,7 +179,7 @@
     "source_name": "Mathseon Notifications",
     "source_url": "https://mathseon.in/notifications/",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:07:07.427713+00:00"
+    "scraped_at": "2026-12-29T07:30:27.094287+00:00"
   },
   {
     "id": "567308212ab9427b3af5275861080f48",
@@ -165,7 +193,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:07:09.034636+00:00"
+    "scraped_at": "2026-12-29T07:30:28.557663+00:00"
   },
   {
     "id": "27277a49db89bf53ed6ddf74b6d18981",
@@ -179,21 +207,7 @@
     "source_name": "Terence Tao Blog",
     "source_url": "https://terrytao.wordpress.com",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:10:52.049417+00:00"
-  },
-  {
-    "id": "9b6d9b316d14ebdb3e3b28a65b523341",
-    "title": "Derived Categories in Geometry and Representation Theory - in honour of Professor Alexey Bondal's 65th birthday",
-    "description": "November 30-December 4, 2026, Kashiwa, Japan: Derived Categories in Geometry and Representation Theory - in honour of Professor Alexey Bondal's 65th birthday, at Kavli IPMU (University of Tokyo).",
-    "url": "https://urldefense.com/v3/__https://indico.ipmu.jp/e/bondal65__;!!Mih3wA!ASRLWVuGBBR-alghY9nGjlOTjDFyDQjH0Dt9XpOYFvBWyCJWDlmiwQIq6E8tZSLfxVMZixKsFodfCB9fiXvsuw$",
-    "deadline": "2026-12-04",
-    "event_date": "2026-12-04",
-    "location": "World",
-    "category": "Conference",
-    "source_name": "Stanford Vakil Conf List",
-    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
-    "is_new": true,
-    "scraped_at": "2026-12-28T07:09:02.589057+00:00"
+    "scraped_at": "2026-12-29T07:32:56.795468+00:00"
   },
   {
     "id": "23b8e84f864c48e67097bb340fa73d42",
@@ -207,7 +221,7 @@
     "source_name": "Terence Tao Blog",
     "source_url": "https://terrytao.wordpress.com",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:10:52.049550+00:00"
+    "scraped_at": "2026-12-29T07:32:56.795683+00:00"
   },
   {
     "id": "2a08c4941bd7ea85c5c3ee711f79a275",
@@ -221,21 +235,7 @@
     "source_name": "Terence Tao Blog",
     "source_url": "https://terrytao.wordpress.com",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:10:52.049686+00:00"
-  },
-  {
-    "id": "40ae66a196e99e43d001d9bca5b2bb51",
-    "title": "\"Belgian-Dutch Algebraic Geometry Seminar\"",
-    "description": "December 11, 2026, Antwerp, Belgium: \"Belgian-Dutch Algebraic Geometry Seminar\", University of Antwerp.",
-    "url": "https://sites.google.com/view/lucagiove/home/bdag26",
-    "deadline": "2026-12-11",
-    "event_date": "2026-12-11",
-    "location": "World",
-    "category": "Conference",
-    "source_name": "Stanford Vakil Conf List",
-    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
-    "is_new": true,
-    "scraped_at": "2026-12-28T07:09:02.589343+00:00"
+    "scraped_at": "2026-12-29T07:32:56.795825+00:00"
   },
   {
     "id": "9ad41ce2967a2bcf660540de773478cb",
@@ -249,7 +249,7 @@
     "source_name": "Terence Tao Blog",
     "source_url": "https://terrytao.wordpress.com",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:10:52.049841+00:00"
+    "scraped_at": "2026-12-29T07:32:56.795964+00:00"
   },
   {
     "id": "a3cf834af83d893e4d56a8c4b46083e5",
@@ -263,7 +263,7 @@
     "source_name": "MathMeetings.net",
     "source_url": "https://mathmeetings.net/",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:07:16.852337+00:00"
+    "scraped_at": "2026-12-29T07:30:36.981780+00:00"
   },
   {
     "id": "7370f8f8dc0755efa7f27fbe28e3e1a3",
@@ -277,7 +277,7 @@
     "source_name": "MathMeetings.net",
     "source_url": "https://mathmeetings.net/",
     "is_new": true,
-    "scraped_at": "2026-12-28T07:07:16.852996+00:00"
+    "scraped_at": "2026-12-29T07:30:36.982438+00:00"
   },
   {
     "id": "f0d456e213ad738c27c0f43a313aa231",
@@ -290,22 +290,8 @@
     "category": "Conference",
     "source_name": "Unified Council",
     "source_url": "https://www.unifiedcouncil.com",
-    "is_new": false,
-    "scraped_at": "2026-10-25T05:02:45.694311+00:00"
-  },
-  {
-    "id": "983482cdcfffdc21863eed95677e57db",
-    "title": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
-    "description": "The most popular upcoming Applied Mathematics conferences include International Conference on Research Developments in Cryptography and Secure Computing (ICRDCSC) (Brussels, Belgium, 26–27 Dec 2026), International conference on Applied Science Mathematics and Statistics (ICASMS) (Chennai, India, 30 Dec 2026), and International Conference on Applied Science Mathematics and Statistics (ICASMS) (Haw…",
-    "url": "https://www.allconferencealert.com/conference/applied-science-mathematics-and-statistics-hawaii-usa-dec-2026-2406324",
-    "deadline": "2026-12-27",
-    "event_date": "2026-12-27",
-    "location": "India",
-    "category": "Workshop / School",
-    "source_name": "AllConferenceAlert Com",
-    "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
-    "is_new": false,
-    "scraped_at": "2026-12-10T14:43:32.548882+00:00"
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:23.685819+00:00"
   },
   {
     "id": "687946f30533a7cd956960dea56cdda3",
@@ -1256,7 +1242,7 @@
     "category": "Conference",
     "source_name": "Ramanujan Math Society",
     "source_url": "https://www.ramanujanmathsociety.org/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:08:49.154778+00:00"
   },
   {
@@ -121040,7 +121026,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:07:36.700923+00:00"
   },
   {
@@ -121054,7 +121040,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:07:36.701179+00:00"
   },
   {
@@ -121068,7 +121054,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:07:36.701430+00:00"
   },
   {
@@ -121082,7 +121068,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:07:36.701683+00:00"
   },
   {
@@ -121096,7 +121082,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:07:36.701956+00:00"
   },
   {
@@ -121110,7 +121096,7 @@
     "category": "Workshop / School",
     "source_name": "Conference Alerts India Stat",
     "source_url": "https://www.conferencealerts.in/india/statistics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:07:38.371868+00:00"
   },
   {
@@ -121124,7 +121110,7 @@
     "category": "Workshop / School",
     "source_name": "Conference Alerts India Stat",
     "source_url": "https://www.conferencealerts.in/india/statistics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:07:38.372116+00:00"
   },
   {
@@ -121138,7 +121124,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:08:53.378224+00:00"
   },
   {
@@ -121152,7 +121138,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:08:55.311304+00:00"
   },
   {
@@ -121166,7 +121152,917 @@
     "category": "Workshop / School",
     "source_name": "AllConferenceAlert World Stat",
     "source_url": "https://www.allconferencealert.com/statistics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2026-12-28T07:08:55.311599+00:00"
+  },
+  {
+    "id": "851ed18c44713e4732a50533de5d6422",
+    "title": "Gabriele Cassese",
+    "description": "Gabriele Cassese",
+    "url": "https://www.maths.ox.ac.uk/people/gabriele.cassese",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "ResearchSeminars.org",
+    "source_url": "https://researchseminars.org/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:30:40.067605+00:00"
+  },
+  {
+    "id": "28b76c85d13bb4d87e948f3fcbe4c4fa",
+    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "description": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "url": "https://www.conferencealerts.in/event/icmpd-2027-kapurthala-2693222",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Math",
+    "source_url": "https://www.conferencealerts.in/india/mathematics",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:30:50.999539+00:00"
+  },
+  {
+    "id": "ea1bbe3043ce3462ac7bdc5050ded0ab",
+    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "description": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "url": "https://www.conferencealerts.in/event/icmpd-2027-ahmednagar-2693240",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Math",
+    "source_url": "https://www.conferencealerts.in/india/mathematics",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:30:50.999810+00:00"
+  },
+  {
+    "id": "77a12dbb33f085b46e90a2ffb945347a",
+    "title": "International Conference on Mathematics, Statistics and Applied Science (ICMSA)",
+    "description": "International Conference on Mathematics, Statistics and Applied Science (ICMSA)",
+    "url": "https://www.conferencealerts.in/event/icmsa-2027-mumbai-2851795",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "Conference Alerts India Stat",
+    "source_url": "https://www.conferencealerts.in/india/statistics",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:30:52.566776+00:00"
+  },
+  {
+    "id": "cc00105e7d435a399e59eca29693cdf4",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.theires.org/conferences/international-conference-on-engineering-mathematics-and-physical-research-cambridge-uk-19th-january-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:51.132970+00:00"
+  },
+  {
+    "id": "8f43c608460bdd2c0a1e3dc72e7a0563",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.isete.org/conferences/global-conference-on-quantum-computing-and-computational-mathematics-mumbai-india-5th-february-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:51.133054+00:00"
+  },
+  {
+    "id": "9a39b6a123dce21c3fdba27bd1172b84",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.sfer.co.in/conferences/international-conference-on-mathematics-of-sampling-and-generative-modelling-tallinn-estonia-12th-february-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:51.133139+00:00"
+  },
+  {
+    "id": "2e7720e5a511e2fd19032abdefd8201d",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.theiier.org/conferences/international-conference-on-quantum-information-theory-applied-mathematics-and-physical-modelling-dubai-uae-3rd-march-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:51.133228+00:00"
+  },
+  {
+    "id": "d3ada5c7a2a85e0c8f2764761206acda",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.irfsr.com/conferences/international-conference-on-computational-statistics-and-data-modelling-tiruchirappalli-india-11th-january-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Stat",
+    "source_url": "https://www.allconferencealert.com/statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:53.020817+00:00"
+  },
+  {
+    "id": "c7483cec05c2f6985db05b1d22dea03f",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.aserd.org/conferences/international-conference-on-applied-statistics-and-data-technologies-daejeon-south-korea-23rd-january-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Stat",
+    "source_url": "https://www.allconferencealert.com/statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:53.020898+00:00"
+  },
+  {
+    "id": "007ef5a70c1a6f34e91f1fd0690c8cd3",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.globalsciencesociety.com/conferences/international-conference-on-bayesian-statistics-and-evidence-synthesis-cape-town-south-africa-25th-january-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Stat",
+    "source_url": "https://www.allconferencealert.com/statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:53.020976+00:00"
+  },
+  {
+    "id": "053f0a64afd3cb4e588e8cb5f281c0ab",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.igrnet.org/conferences/international-research-conference-on-data-science-and-nonparametric-statistics-antalya-turkey-26th-june-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Stat",
+    "source_url": "https://www.allconferencealert.com/statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:53.021055+00:00"
+  },
+  {
+    "id": "6f455ac35f3339900930a0bc2370625e",
+    "title": "International Conference on Statistics and Genomic Epidemiology",
+    "description": "International Conference on Statistics and Genomic Epidemiology",
+    "url": "https://www.allconferencealert.com/conference/statistics-and-genomic-epidemiology-san-diego-usa-feb-2027-3204255",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "AllConferenceAlert World Stat",
+    "source_url": "https://www.allconferencealert.com/statistics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:53.022512+00:00"
+  },
+  {
+    "id": "f1918da661eb75d85280d58e0db2292f",
+    "title": "Genova Torino Milano Seminar: Some Topics in Commutative Algebra and Algebraic Geometry",
+    "description": "January 19-20, 2027, Milan, Italy: Genova Torino Milano Seminar: Some Topics in Commutative Algebra and Algebraic Geometry, at the Politecnico di Milano.",
+    "url": "https://www.mate.polimi.it/events/GTM2027/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.214227+00:00"
+  },
+  {
+    "id": "65f6320d72569d5ebd8a39bb345d5337",
+    "title": "Curves in Varieties via Geometry and Arithmetic",
+    "description": "March 8-12, 2027, Lausanne, Switzerland: Curves in Varieties via Geometry and Arithmetic, at the Bernoulli Centre, EPFL.",
+    "url": "https://bernoulli.epfl.ch/programs/curves-on-varieties-via-geometry-and-arithmetics/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.215092+00:00"
+  },
+  {
+    "id": "cd0a600d3c9df0aff80a875614dabcf1",
+    "title": "Womxn in Number Theory and Geometry (WINGs) 2027",
+    "description": "April 6-9, 2027, Maidstone, United Kingdom: Womxn in Number Theory and Geometry (WINGs) 2027, at the Mercure Maidstone Great Danes Hotel.",
+    "url": "https://sites.google.com/view/wings2027/",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216307+00:00"
+  },
+  {
+    "id": "df750b950d459469add85041825e9b42",
+    "title": "New and Old in Complex Geometry",
+    "description": "April 14-16, 2027, Coventry, United Kingdom: New and Old in Complex Geometry, at the University of Warwick.",
+    "url": "https://rdervan.warwick.ac.uk/newandold.html",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216358+00:00"
+  },
+  {
+    "id": "0bfa89c08e75dd134d8120c29cbabbfc",
+    "title": "t-structures in the Midlands",
+    "description": "April 21-23, 2027, Coventry, United Kingdom: t-structures in the Midlands, at the University of Warwick.",
+    "url": "https://sites.google.com/view/t-structures-in-the-midlands/home",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216406+00:00"
+  },
+  {
+    "id": "55080548f2455f57ae291becba72e94f",
+    "title": "2nd Brazilian Northeastern Meeting on Commutative Algebra and Algebraic Geometry (ENEAG 2027)",
+    "description": "April 26-30, 2027, Aracaju, Brazil: 2nd Brazilian Northeastern Meeting on Commutative Algebra and Algebraic Geometry (ENEAG 2027), at the Universidade Federal de Sergipe (UFS).",
+    "url": "https://urldefense.com/v3/__https://sites.google.com/view/eneag2027__;!!Mih3wA!ASRLWVuGBBR-alghY9nGjlOTjDFyDQjH0Dt9XpOYFvBWyCJWDlmiwQIq6E8tZSLfxVMZixKsFodfCB_3CSF4TA$",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216470+00:00"
+  },
+  {
+    "id": "4c276fa123f43a25b886ad9fd3e788f4",
+    "title": "\"Toric Vector Bundles and Combinatorics\"",
+    "description": "April 26-30, 2027, Edinburgh, United Kingdom: conference on \"Toric Vector Bundles and Combinatorics\", at the University of Edinburgh.",
+    "url": "https://www.agq-cdt.org/events/tvbconference2027/",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216524+00:00"
+  },
+  {
+    "id": "a0c5430c8f25fc4848276b3f0e6d8709",
+    "title": "Higher Structures in Arithmetic Geometry",
+    "description": "May 3-7, 2027, Milano, Italy: summer school on Higher Structures in Arithmetic Geometry, at the University of Milan. The school is part of the Spring/Summer 2027 \"Special Trimester in Arithmetic Geometry\" in Milano.",
+    "url": "https://sites.unimi.it/arith-geom-2027/conferences/higher-structures.html",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216590+00:00"
+  },
+  {
+    "id": "b55097693eb6b498f3bb1dce294bdbf1",
+    "title": "\"Variations around the Hilbert Property\" and \"Anabelian Reconstruction Principles\"",
+    "description": "May 17-21, 2027, Kyoto, Japan: mini-courses on \"Variations around the Hilbert Property\" and \"Anabelian Reconstruction Principles\", at RIMS, Kyoto University, as part of the Arithmetic, Homotopy, and Geometry special year.",
+    "url": "https://ahgt.math.cnrs.fr/AHG-year_27-28/Season-A/",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216675+00:00"
+  },
+  {
+    "id": "dfa0db796833900770c5fc575a030543",
+    "title": "Arrangements and Beyond in Bologna",
+    "description": "May 17-21, 2027, Bologna, Italy: Arrangements and Beyond in Bologna, at the University of Bologna, celebrating Mario Salvetti's 70th birthday.",
+    "url": "https://sites.google.com/view/aabb2027/home-page",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216730+00:00"
+  },
+  {
+    "id": "97799d954e921d46570efab965076666",
+    "title": "VBAC 2027: Interactions in the Geometry of Moduli Spaces",
+    "description": "May 24-28, 2027, Trieste, Italy: VBAC 2027: Interactions in the Geometry of Moduli Spaces, at ICTP.",
+    "url": "https://sites.google.com/view/vbac-2027/home-page",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216846+00:00"
+  },
+  {
+    "id": "db979c6e6a6e6e7a4b1fd4e7815f2ced",
+    "title": "Interactions between Arithmetic and Geometry in Positive Characteristic",
+    "description": "May 25-27, 2027, Orsay, France: workshop on Interactions between Arithmetic and Geometry in Positive Characteristic, at the Laboratoire de Mathematiques d'Orsay.",
+    "url": "https://sites.google.com/view/arithmeticandgeometryorsay2027/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216903+00:00"
+  },
+  {
+    "id": "8e3e5a996d4b47e382d0dc887b6be634",
+    "title": "Complex Geometry",
+    "description": "June 7-9, 2027, Zurich, Switzerland: workshop on Complex Geometry, in Memory of Christian Okonek, at the University of Zurich (Irchel campus).",
+    "url": "https://www.i2m.univ-amu.fr/perso/andrei.teleman/workshop-christian/",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.216954+00:00"
+  },
+  {
+    "id": "eb01639d3bcd21cf2a061016a2325bd4",
+    "title": "Semi-Infinite and Double Affine Geometry and Geometric Representation Theory",
+    "description": "June 7-11, 2027, Glasgow, United Kingdom: workshop on Semi-Infinite and Double Affine Geometry and Geometric Representation Theory, at the University of Glasgow.",
+    "url": "https://stefandawydiak.github.io/workshop.html",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.217011+00:00"
+  },
+  {
+    "id": "9e23ccc337d8952afac900e53d76bfd6",
+    "title": "WIAG 3: Collaborative Workshop in Algebraic Geometry",
+    "description": "June 13-18, 2027, Oaxaca, Mexico: WIAG 3: Collaborative Workshop in Algebraic Geometry, at Casa Matematica Oaxaca (CMO).",
+    "url": "https://sites.google.com/view/wiag3-2027/home",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.217062+00:00"
+  },
+  {
+    "id": "ec3516006f1040635038de3fe36373fb",
+    "title": "\"Algebraic Analysis and Connections\"",
+    "description": "June 14-18, 2027, Padova, Italy: conference on \"Algebraic Analysis and Connections\", at the University of Padova, celebrating Andrea D'Agnolo's 60th birthday.",
+    "url": "https://events.math.unipd.it/AAC-2027",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "Stanford Vakil Conf List",
+    "source_url": "https://math.stanford.edu/~vakil/conferences.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:31:58.217116+00:00"
+  },
+  {
+    "id": "ed82fb4dae62f4c213311cd26da23477",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.academicsera.com/conferences/international-conference-on-applied-chemical-sciences-and-engineering-practice-beijing-china-7th-january-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert Com",
+    "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:23.982726+00:00"
+  },
+  {
+    "id": "dad6c84ee9f67cf1f979a91fd1311374",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.technoconferences.com/conferences/international-conference-on-engineering-research-and-applied-technologies-kyoto-japan-7th-january-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert Com",
+    "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:23.982806+00:00"
+  },
+  {
+    "id": "39efa016e7faac35c3dbb179bacbcd04",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.theiier.org/conferences/global-conference-on-quantum-science-applied-mathematics-and-computational-modelling-edinburgh-uk-7th-january-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert Com",
+    "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:23.982888+00:00"
+  },
+  {
+    "id": "9954ac6d9bb94d1e85856adfc698d0da",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.conferenceresearchnetwork.com/conferences/international-conference-on-applied-science-mathematics-and-statistics-kyoto-japan-8th-january-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert Com",
+    "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:23.982969+00:00"
+  },
+  {
+    "id": "65208cccd52f2fd1a9cd40789b798f2b",
+    "title": "mobile4medicine-27",
+    "description": "mobile4medicine-27",
+    "url": "https://easychair.org/cfp/mobile4medicine-27",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.665995+00:00"
+  },
+  {
+    "id": "042126706cdfa5616dc5bb9dad98e478",
+    "title": "mobile and wearable health",
+    "description": "mobile and wearable health machine learning for healthcare biosignal processing telemedicine and remote monitoring",
+    "url": "https://easychair.org/cfp/topic?tid=38567255",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666049+00:00"
+  },
+  {
+    "id": "490ab8e08a5b802afeeac5d38aa81782",
+    "title": "machine learning for healthcare",
+    "description": "mobile and wearable health machine learning for healthcare biosignal processing telemedicine and remote monitoring",
+    "url": "https://easychair.org/cfp/topic?tid=15457889",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666098+00:00"
+  },
+  {
+    "id": "e8335c211e337bfbe785b32e5e4d0ff9",
+    "title": "biosignal processing",
+    "description": "mobile and wearable health machine learning for healthcare biosignal processing telemedicine and remote monitoring",
+    "url": "https://easychair.org/cfp/topic?tid=361894",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666146+00:00"
+  },
+  {
+    "id": "56be340ebf61ff26fd329b99609a4e07",
+    "title": "telemedicine and remote monitoring",
+    "description": "mobile and wearable health machine learning for healthcare biosignal processing telemedicine and remote monitoring",
+    "url": "https://easychair.org/cfp/topic?tid=44944115",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666193+00:00"
+  },
+  {
+    "id": "3bb28a265845dbdd1c02973da381c45a",
+    "title": "engenharia de software",
+    "description": "engenharia de software inteligência artificial e ia generativa ciência de dados cibersegurança e privacidade",
+    "url": "https://easychair.org/cfp/topic?tid=249433",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666247+00:00"
+  },
+  {
+    "id": "66a944fbbc2eac5d26feaddfeb53c6ca",
+    "title": "inteligência artificial e ia generativa",
+    "description": "engenharia de software inteligência artificial e ia generativa ciência de dados cibersegurança e privacidade",
+    "url": "https://easychair.org/cfp/topic?tid=44941532",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666297+00:00"
+  },
+  {
+    "id": "6b69de507b88c64a3312bee5d36df574",
+    "title": "ciência de dados",
+    "description": "engenharia de software inteligência artificial e ia generativa ciência de dados cibersegurança e privacidade",
+    "url": "https://easychair.org/cfp/topic?tid=15075152",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666342+00:00"
+  },
+  {
+    "id": "7d2031c2976359eb79244d3dbac77bce",
+    "title": "cibersegurança e privacidade",
+    "description": "engenharia de software inteligência artificial e ia generativa ciência de dados cibersegurança e privacidade",
+    "url": "https://easychair.org/cfp/topic?tid=44941533",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666390+00:00"
+  },
+  {
+    "id": "a0c86cca9355420ec44e8dcca7d2c409",
+    "title": "ai security and trustworthy systems",
+    "description": "ai security and trustworthy systems cybersecurity and resilience dependable computing systems secure and dependable hardware",
+    "url": "https://easychair.org/cfp/topic?tid=44935351",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666473+00:00"
+  },
+  {
+    "id": "3c73761647a994da115a741b4b870aa3",
+    "title": "cybersecurity and resilience",
+    "description": "ai security and trustworthy systems cybersecurity and resilience dependable computing systems secure and dependable hardware",
+    "url": "https://easychair.org/cfp/topic?tid=35982139",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666521+00:00"
+  },
+  {
+    "id": "ce543356ad4aa692ff39bce30678913f",
+    "title": "dependable computing systems",
+    "description": "ai security and trustworthy systems cybersecurity and resilience dependable computing systems secure and dependable hardware",
+    "url": "https://easychair.org/cfp/topic?tid=2955826",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666569+00:00"
+  },
+  {
+    "id": "f8365ea02a9701ae3a66a107cb3e85ff",
+    "title": "secure and dependable hardware",
+    "description": "ai security and trustworthy systems cybersecurity and resilience dependable computing systems secure and dependable hardware",
+    "url": "https://easychair.org/cfp/topic?tid=44935352",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666631+00:00"
+  },
+  {
+    "id": "9cca94411d6d836f3f3b1e4a9a48fa32",
+    "title": "energy technology and management",
+    "description": "electrical and electronics engineering energy technology and management water resource engineering and management agricultural biological and food engineering",
+    "url": "https://easychair.org/cfp/topic?tid=37160014",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666906+00:00"
+  },
+  {
+    "id": "b35677666dd4f96239aae3b842c0b02a",
+    "title": "water resource engineering and management",
+    "description": "electrical and electronics engineering energy technology and management water resource engineering and management agricultural biological and food engineering",
+    "url": "https://easychair.org/cfp/topic?tid=38369200",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.666957+00:00"
+  },
+  {
+    "id": "730e586277b76616fb5ae67e36cb6e0f",
+    "title": "agricultural biological and food engineering",
+    "description": "electrical and electronics engineering energy technology and management water resource engineering and management agricultural biological and food engineering",
+    "url": "https://easychair.org/cfp/topic?tid=38369201",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667010+00:00"
+  },
+  {
+    "id": "5079ca494bed19a8af55f2011c9c60f4",
+    "title": "psicología clínica",
+    "description": "psicología clínica psicología social psicología del desarrollo neurociencias",
+    "url": "https://easychair.org/cfp/topic?tid=1500145",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667057+00:00"
+  },
+  {
+    "id": "87d260fb5906ca46fe104bf4229e26e1",
+    "title": "psicología social",
+    "description": "psicología clínica psicología social psicología del desarrollo neurociencias",
+    "url": "https://easychair.org/cfp/topic?tid=12422827",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667099+00:00"
+  },
+  {
+    "id": "c9bc6988482c3d2efef0cc468baaccec",
+    "title": "psicología del desarrollo",
+    "description": "psicología clínica psicología social psicología del desarrollo neurociencias",
+    "url": "https://easychair.org/cfp/topic?tid=1845138",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667141+00:00"
+  },
+  {
+    "id": "54c33fc8d03a918319cd0160a3dd27f4",
+    "title": "diseño de experiencias de aprendizaje",
+    "description": "diseño de experiencias de aprendizaje tecnologías emergentes para la educación evaluación orientada al aprendizaje desarrollo de competencias",
+    "url": "https://easychair.org/cfp/topic?tid=28114107",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667239+00:00"
+  },
+  {
+    "id": "6a1f6334cc4fd420237e532318ddbb94",
+    "title": "tecnologías emergentes para la educación",
+    "description": "diseño de experiencias de aprendizaje tecnologías emergentes para la educación evaluación orientada al aprendizaje desarrollo de competencias",
+    "url": "https://easychair.org/cfp/topic?tid=44921716",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667291+00:00"
+  },
+  {
+    "id": "7f382a17e582483f230fee10b64c7829",
+    "title": "evaluación orientada al aprendizaje",
+    "description": "diseño de experiencias de aprendizaje tecnologías emergentes para la educación evaluación orientada al aprendizaje desarrollo de competencias",
+    "url": "https://easychair.org/cfp/topic?tid=1230113",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667343+00:00"
+  },
+  {
+    "id": "53c90641c5d3bee029496ccea4558155",
+    "title": "desarrollo de competencias",
+    "description": "diseño de experiencias de aprendizaje tecnologías emergentes para la educación evaluación orientada al aprendizaje desarrollo de competencias",
+    "url": "https://easychair.org/cfp/topic?tid=464412",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667411+00:00"
+  },
+  {
+    "id": "dc959bca282028ca35060164e734445b",
+    "title": "hardware accelerators",
+    "description": "reconfigurable computing fpga hardware accelerators high performance computing",
+    "url": "https://easychair.org/cfp/topic?tid=48714",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667508+00:00"
+  },
+  {
+    "id": "6f2c77f90976d8dc007f866f593676f2",
+    "title": "smart and resilient transportation systems.",
+    "description": "smart and resilient transportation systems. automation_optimization and innovation in logistics cognitive_cities and sustainable transport ecosystem human_centered mobility: behavior_technology_intelligence_and_interaction",
+    "url": "https://easychair.org/cfp/topic?tid=44920120",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667729+00:00"
+  },
+  {
+    "id": "e1cf62975c1ec2f2d067f77c8f6b139a",
+    "title": "automation_optimization and innovation in logistics",
+    "description": "smart and resilient transportation systems. automation_optimization and innovation in logistics cognitive_cities and sustainable transport ecosystem human_centered mobility: behavior_technology_intelligence_and_interaction",
+    "url": "https://easychair.org/cfp/topic?tid=38993133",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667789+00:00"
+  },
+  {
+    "id": "bc8d20955cbc694dbc37eae2ef45a1af",
+    "title": "cognitive_cities and sustainable transport ecosystem",
+    "description": "smart and resilient transportation systems. automation_optimization and innovation in logistics cognitive_cities and sustainable transport ecosystem human_centered mobility: behavior_technology_intelligence_and_interaction",
+    "url": "https://easychair.org/cfp/topic?tid=44920143",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667849+00:00"
+  },
+  {
+    "id": "99f99351c5f005367ff85e2ce4d8b411",
+    "title": "human_centered mobility: behavior_technology_intelligence_and_interaction",
+    "description": "smart and resilient transportation systems. automation_optimization and innovation in logistics cognitive_cities and sustainable transport ecosystem human_centered mobility: behavior_technology_intelligence_and_interaction",
+    "url": "https://easychair.org/cfp/topic?tid=44920146",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.667909+00:00"
+  },
+  {
+    "id": "9e07d7dac8fe0afdf22a4c6560861f70",
+    "title": "next generation power networks",
+    "description": "next generation power networks intelligent load monitoring ai for power systems e mobility and power systems",
+    "url": "https://easychair.org/cfp/topic?tid=44842449",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Exam / Notification",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.668012+00:00"
+  },
+  {
+    "id": "f942c9ae5c05d124eac316b660f72e3a",
+    "title": "intelligent load monitoring",
+    "description": "next generation power networks intelligent load monitoring ai for power systems e mobility and power systems",
+    "url": "https://easychair.org/cfp/topic?tid=44842450",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Exam / Notification",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.668058+00:00"
+  },
+  {
+    "id": "c1d552bf06f565f94ea8463a873aa91b",
+    "title": "ai for power systems",
+    "description": "next generation power networks intelligent load monitoring ai for power systems e mobility and power systems",
+    "url": "https://easychair.org/cfp/topic?tid=44842451",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Exam / Notification",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.668105+00:00"
+  },
+  {
+    "id": "a9afaf42a46a26cdc3e635984940c253",
+    "title": "e mobility and power systems",
+    "description": "next generation power networks intelligent load monitoring ai for power systems e mobility and power systems",
+    "url": "https://easychair.org/cfp/topic?tid=44842452",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Exam / Notification",
+    "source_name": "EasyChair CFP",
+    "source_url": "https://easychair.org/cfp/",
+    "is_new": true,
+    "scraped_at": "2026-12-29T07:32:29.668152+00:00"
   }
 ]
