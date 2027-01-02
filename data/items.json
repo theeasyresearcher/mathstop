@@ -11,7 +11,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:23:01.850899+00:00"
+    "scraped_at": "2027-01-02T06:55:02.187742+00:00"
   },
   {
     "id": "ceda61484e2b3e073cb8a9b15c2e55f8",
@@ -25,7 +25,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:23:01.850130+00:00"
+    "scraped_at": "2027-01-02T06:55:02.187009+00:00"
   },
   {
     "id": "1cef7f99ebcd0e1950f63ec03502aa1d",
@@ -39,7 +39,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:24:59.374242+00:00"
+    "scraped_at": "2027-01-02T06:56:57.589400+00:00"
   },
   {
     "id": "52904ed4a5ceb9e8190cf67b4a2a5adf",
@@ -53,7 +53,7 @@
     "source_name": "Ramanujan Math Society",
     "source_url": "https://www.ramanujanmathsociety.org/",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:24:35.849165+00:00"
+    "scraped_at": "2027-01-02T06:56:15.909587+00:00"
   },
   {
     "id": "45fe337cb4030ce69caa20cc0c288687",
@@ -67,7 +67,7 @@
     "source_name": "IIT Bombay Maths",
     "source_url": "https://www.math.iitb.ac.in/NewsEvents/events.php",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:24:59.373974+00:00"
+    "scraped_at": "2027-01-02T06:56:57.589149+00:00"
   },
   {
     "id": "e84b6044d31bd9547e11888b7fc4d589",
@@ -81,7 +81,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:23:01.849741+00:00"
+    "scraped_at": "2027-01-02T06:55:02.186651+00:00"
   },
   {
     "id": "37e1dd1ca28c4f4cbfa52793335fb259",
@@ -95,7 +95,7 @@
     "source_name": "HBCSE Olympiads",
     "source_url": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2025-2026/",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:24:55.843619+00:00"
+    "scraped_at": "2027-01-02T06:56:36.000326+00:00"
   },
   {
     "id": "540990b5464d8763cb8354334ce03ea6",
@@ -109,7 +109,7 @@
     "source_name": "IMU",
     "source_url": "https://www.mathunion.org",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:25:19.449461+00:00"
+    "scraped_at": "2027-01-02T06:57:39.327974+00:00"
   },
   {
     "id": "967b00b2c4b3c2d7c92e1a7eb4a918bc",
@@ -123,7 +123,7 @@
     "source_name": "IASC-ISI",
     "source_url": "https://iasc-isi.org/",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:24:46.186520+00:00"
+    "scraped_at": "2027-01-02T06:56:26.848671+00:00"
   },
   {
     "id": "e9cded5d2d79d3f4a31d29d1f3d2d47f",
@@ -137,7 +137,7 @@
     "source_name": "IMO Foundation",
     "source_url": "https://imof.co",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:25:19.254690+00:00"
+    "scraped_at": "2027-01-02T06:57:39.027528+00:00"
   },
   {
     "id": "d565f9b56ed0c98ce9c7d22ba3f252cd",
@@ -151,7 +151,7 @@
     "source_name": "IMO Foundation",
     "source_url": "https://imof.co",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:25:19.254781+00:00"
+    "scraped_at": "2027-01-02T06:57:39.027616+00:00"
   },
   {
     "id": "296cd4ad57d3d59a9f338540f88828bc",
@@ -165,21 +165,7 @@
     "source_name": "ICM 2026",
     "source_url": "https://www.mathunion.org/icm/icm-2026",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:25:18.095536+00:00"
-  },
-  {
-    "id": "77377557319f98ea836823b981d37c1e",
-    "title": "KSET Exam Date Published Kerala SET July 2026 is scheduled to be conducted on 2 August 2026 (Tentative). 6 months ago",
-    "description": "KSET Exam Date Published Kerala SET July 2026 is scheduled to be conducted on 2 August 2026 (Tentative). 6 months ago",
-    "url": "https://lbsedp.lbscentre.in/setjul26/",
-    "deadline": "2026-08-02",
-    "event_date": "2026-08-02",
-    "location": "India",
-    "category": "Exam / Notification",
-    "source_name": "Mathseon Notifications",
-    "source_url": "https://mathseon.in/notifications/",
-    "is_new": true,
-    "scraped_at": "2027-01-01T07:23:00.614105+00:00"
+    "scraped_at": "2027-01-02T06:57:37.860702+00:00"
   },
   {
     "id": "567308212ab9427b3af5275861080f48",
@@ -193,7 +179,7 @@
     "source_name": "TIFR Math",
     "source_url": "https://mathweb.tifr.res.in/conferences.html",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:23:01.849561+00:00"
+    "scraped_at": "2027-01-02T06:55:02.186480+00:00"
   },
   {
     "id": "27277a49db89bf53ed6ddf74b6d18981",
@@ -207,7 +193,7 @@
     "source_name": "Terence Tao Blog",
     "source_url": "https://terrytao.wordpress.com",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:25:24.739085+00:00"
+    "scraped_at": "2027-01-02T06:58:05.698188+00:00"
   },
   {
     "id": "4519c8c1b3d9dbbb7e9c961f8f0fdccd",
@@ -221,7 +207,7 @@
     "source_name": "IMSA India",
     "source_url": "https://www.imsaindia.org/",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:23:55.379978+00:00"
+    "scraped_at": "2027-01-02T06:56:13.131661+00:00"
   },
   {
     "id": "23b8e84f864c48e67097bb340fa73d42",
@@ -235,7 +221,7 @@
     "source_name": "Terence Tao Blog",
     "source_url": "https://terrytao.wordpress.com",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:25:24.739178+00:00"
+    "scraped_at": "2027-01-02T06:58:05.698270+00:00"
   },
   {
     "id": "2a08c4941bd7ea85c5c3ee711f79a275",
@@ -249,7 +235,7 @@
     "source_name": "Terence Tao Blog",
     "source_url": "https://terrytao.wordpress.com",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:25:24.739271+00:00"
+    "scraped_at": "2027-01-02T06:58:05.698351+00:00"
   },
   {
     "id": "9ad41ce2967a2bcf660540de773478cb",
@@ -263,7 +249,7 @@
     "source_name": "Terence Tao Blog",
     "source_url": "https://terrytao.wordpress.com",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:25:24.739365+00:00"
+    "scraped_at": "2027-01-02T06:58:05.698430+00:00"
   },
   {
     "id": "a3cf834af83d893e4d56a8c4b46083e5",
@@ -277,7 +263,7 @@
     "source_name": "MathMeetings.net",
     "source_url": "https://mathmeetings.net/",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:23:10.409434+00:00"
+    "scraped_at": "2027-01-02T06:55:29.425837+00:00"
   },
   {
     "id": "7370f8f8dc0755efa7f27fbe28e3e1a3",
@@ -291,7 +277,7 @@
     "source_name": "MathMeetings.net",
     "source_url": "https://mathmeetings.net/",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:23:10.409861+00:00"
+    "scraped_at": "2027-01-02T06:55:29.426234+00:00"
   },
   {
     "id": "f0d456e213ad738c27c0f43a313aa231",
@@ -305,7 +291,7 @@
     "source_name": "Unified Council",
     "source_url": "https://www.unifiedcouncil.com",
     "is_new": true,
-    "scraped_at": "2027-01-01T07:25:11.369897+00:00"
+    "scraped_at": "2027-01-02T06:57:30.102402+00:00"
   },
   {
     "id": "a3f3991e034a2c47bf21611506953d0e",
@@ -123532,7 +123518,7 @@
     "category": "Conference",
     "source_name": "DataEvents.co ML",
     "source_url": "https://dataevents.co/ml",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:23:03.406825+00:00"
   },
   {
@@ -123546,7 +123532,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:23:26.708608+00:00"
   },
   {
@@ -123560,7 +123546,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:23:26.708746+00:00"
   },
   {
@@ -123574,7 +123560,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Math",
     "source_url": "https://www.conferencealerts.in/india/mathematics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:23:26.708884+00:00"
   },
   {
@@ -123588,7 +123574,7 @@
     "category": "Conference",
     "source_name": "Conference Alerts India Stat",
     "source_url": "https://www.conferencealerts.in/india/statistics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:23:27.900777+00:00"
   },
   {
@@ -123602,7 +123588,7 @@
     "category": "Workshop / School",
     "source_name": "Conference Alerts India Stat",
     "source_url": "https://www.conferencealerts.in/india/statistics",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:23:27.900915+00:00"
   },
   {
@@ -123616,7 +123602,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:24:39.865151+00:00"
   },
   {
@@ -123630,7 +123616,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert World Math",
     "source_url": "https://www.allconferencealert.com/mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:24:39.865178+00:00"
   },
   {
@@ -123644,7 +123630,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert Com",
     "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:11.709793+00:00"
   },
   {
@@ -123658,7 +123644,7 @@
     "category": "Conference",
     "source_name": "AllConferenceAlert Com",
     "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:11.710187+00:00"
   },
   {
@@ -123672,7 +123658,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828510+00:00"
   },
   {
@@ -123686,7 +123672,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828613+00:00"
   },
   {
@@ -123700,7 +123686,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828639+00:00"
   },
   {
@@ -123714,7 +123700,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828665+00:00"
   },
   {
@@ -123728,7 +123714,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828703+00:00"
   },
   {
@@ -123742,7 +123728,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828733+00:00"
   },
   {
@@ -123756,7 +123742,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828795+00:00"
   },
   {
@@ -123770,7 +123756,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828865+00:00"
   },
   {
@@ -123784,7 +123770,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828896+00:00"
   },
   {
@@ -123798,7 +123784,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.828926+00:00"
   },
   {
@@ -123812,7 +123798,7 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.829008+00:00"
   },
   {
@@ -123826,7 +123812,259 @@
     "category": "Conference",
     "source_name": "EasyChair CFP",
     "source_url": "https://easychair.org/cfp/",
-    "is_new": true,
+    "is_new": false,
     "scraped_at": "2027-01-01T07:25:16.829032+00:00"
+  },
+  {
+    "id": "139eb9c3fc2c4b81a504e89f37f33573",
+    "title": "https://forms.gle/PykhHHmCgd1N9Sxf7",
+    "description": "Time: 10:00 AM to 6:30 PMVenue: ICSP, Kolkata, India.The ICSP symposium will introduce how scientific payloads and satellites are conceived, built, tested and used. The proposed sessions cover satellite subsystems, science payloads, balloon experiments, data analysis, future missions and meteorological satellite applications. Invited speakers will be from leading institutions, including Universit…",
+    "url": "https://forms.gle/PykhHHmCgd1N9Sxf7?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFZYkxJZ1BlYkF2Z3V3S0Y4c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH2ctFndrH8vg0pgd11O2PfKVmuaBMibnxwB8WD_zREQp8-_HqsrG0q1WdKMW_aem_MXa2oyH_xAiDKPs3xXHNPA",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "P Kalika",
+    "source_url": "https://pkalika.in/webinars-workshop-conference/",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:00.699039+00:00"
+  },
+  {
+    "id": "a227218492b60cdd6c075d4f0db0d803",
+    "title": "https://forms.gle/PbXP8U2tnZnfa8oa9",
+    "description": "Register: https://forms.gle/PbXP8U2tnZnfa8oa9",
+    "url": "https://l.facebook.com/l.php?u=https%3A%2F%2Fforms.gle%2FPbXP8U2tnZnfa8oa9%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFZYkxJZ1BlYkF2Z3V3S0Y4c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH6gNLc2nd9lzRJdQ1kFuhMR1yGf95gxsyPsPBAAirD7SuSsCr4-ggtzjU9Ql_aem_42z2Bel2ubrZSKN94GuB8g&h=AUAT4J9i4DH7P8lxVGFtdZI9IdDHBaOuSPDrnzM_GR1JFO2S-yAVYC1lefFSFItN2Sr4J9OSa84Ix5Qq8_ZdEiqow0vZ8xgBAu_cbZBv5QatjBiIAL3X5n23O8trbxElwKbh_dOT82fvxBU6268JD8E0xkYiloR9Nw&__tn__=-UK*F&c[0]=AUDS-GtMDCdkEw2uG-dudLLJ1-qBgdhmORJfrQkaP2Waliy10LMlmuhPiJpP0gJJIDywdJavx_K45gsJhWBj5V8NqSPwM9ok9Wsj151hb4atb20uGkY7liEyxG3gQ0qL9wvbolX6_b5bgqRHXsvoAFE276mJVrD3ZHtNE2zRFD2JFJD_4tjMxOIFqF3pLDOnP9LccI280LFUYc6XLY4fu2GUtNQdrejzM0rTiRrawvwCHw5grjZpql-2rOpil2NUu7ks",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Workshop / School",
+    "source_name": "P Kalika",
+    "source_url": "https://pkalika.in/webinars-workshop-conference/",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:00.699115+00:00"
+  },
+  {
+    "id": "730ecc6be88db1b1c8eece7d2bd503d0",
+    "title": "main conference style files",
+    "description": "Jan 1: ICLR 2027 main conference style files updated Hotel reservations for ICLR 2027 are now open. You can book up to 19 rooms online at anytime.",
+    "url": "https://media.iclr.cc/Conferences/ICLR2027/iclr-2027-style-files.zip",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "ICLR",
+    "source_url": "https://iclr.cc/",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:04.476569+00:00"
+  },
+  {
+    "id": "4e21e88459a1c5dabe34d0d74ae15750",
+    "title": "Groups and Topological Groups",
+    "description": "Groups and Topological Groups",
+    "url": "https://sites.google.com/view/gtg2027winter/home-page",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "MathMeetings.net",
+    "source_url": "https://mathmeetings.net/",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:29.426542+00:00"
+  },
+  {
+    "id": "ed79b19c049520361708f300f05afcf4",
+    "title": "Google calendar",
+    "description": "Google calendar iCalendar .ics",
+    "url": "https://www.google.com/calendar/event?action=TEMPLATE&text=Groups+and+Topological+Groups&dates=20270122/20270124&details=https://sites.google.com/view/gtg2027winter/home-page&location=Udine%3B+Italy",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "MathMeetings.net",
+    "source_url": "https://mathmeetings.net/",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:29.426564+00:00"
+  },
+  {
+    "id": "58934b2498ee0971c9760231c629d3be",
+    "title": "Stable homotopy theory and arithmetic geometry",
+    "description": "Stable homotopy theory and arithmetic geometry",
+    "url": "https://cmsa.fas.harvard.edu/event/htag/",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "MathMeetings.net",
+    "source_url": "https://mathmeetings.net/",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:29.426669+00:00"
+  },
+  {
+    "id": "eabde79be00e44507d6973b6c66eef84",
+    "title": "Google calendar",
+    "description": "Google calendar iCalendar .ics",
+    "url": "https://www.google.com/calendar/event?action=TEMPLATE&text=Stable+homotopy+theory+and+arithmetic+geometry&dates=20270215/20270516&details=https://cmsa.fas.harvard.edu/event/htag/&location=Cambridge%2C+MA%3B+United+States",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "MathMeetings.net",
+    "source_url": "https://mathmeetings.net/",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:29.426691+00:00"
+  },
+  {
+    "id": "7fdc7bafb2c9a75206ffc33164034daa",
+    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "description": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "url": "https://www.conferencealerts.in/event/icmpd-2027-puri-2693348",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Math",
+    "source_url": "https://www.conferencealerts.in/india/mathematics",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:46.011382+00:00"
+  },
+  {
+    "id": "e6f3f6c34fe051577b813e8233e9c3b2",
+    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "description": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "url": "https://www.conferencealerts.in/event/icmpd-2027-guntur-2693366",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Math",
+    "source_url": "https://www.conferencealerts.in/india/mathematics",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:46.011546+00:00"
+  },
+  {
+    "id": "41eb722c2f0fffe515d9f925764465c3",
+    "title": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "description": "International Conference on Mathematical, Physics, and Dynamics (ICMPD)",
+    "url": "https://www.conferencealerts.in/event/icmpd-2027-bangalore-2693384",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Math",
+    "source_url": "https://www.conferencealerts.in/india/mathematics",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:46.011699+00:00"
+  },
+  {
+    "id": "37a2b67de834df6e3ecc12cad33ebdf8",
+    "title": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "description": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "url": "https://www.conferencealerts.in/event/icasms-2027-jodhpur-2849670",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "Conference Alerts India Stat",
+    "source_url": "https://www.conferencealerts.in/india/statistics",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:47.167949+00:00"
+  },
+  {
+    "id": "e27e867d36e46378a719e2e71357e3f2",
+    "title": "International Conference on Mathematics, Statistics and Applied Science (ICMSA)",
+    "description": "International Conference on Mathematics, Statistics and Applied Science (ICMSA)",
+    "url": "https://www.conferencealerts.in/event/icmsa-2027-lakshadweep-2851809",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "Conference Alerts India Stat",
+    "source_url": "https://www.conferencealerts.in/india/statistics",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:47.168095+00:00"
+  },
+  {
+    "id": "472d35a28462346b8ce4f5e7aef86dc6",
+    "title": "International Conference on Graph Mining and Relational Analytics (ICGMRA)",
+    "description": "International Conference on Graph Mining and Relational Analytics (ICGMRA)",
+    "url": "https://www.conferencealerts.in/event/icgmra-2027-pune-2888268",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Conference",
+    "source_name": "Conference Alerts India Stat",
+    "source_url": "https://www.conferencealerts.in/india/statistics",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:47.168244+00:00"
+  },
+  {
+    "id": "9c99da0c9b8b2b0922d7b8ffa0c7d90a",
+    "title": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "description": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "url": "https://www.conferencealerts.in/event/icasms-2027-jaipur-2849688",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "Conference Alerts India Stat",
+    "source_url": "https://www.conferencealerts.in/india/statistics",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:47.168394+00:00"
+  },
+  {
+    "id": "9ae53037d8728bb061a18fe16c7526ec",
+    "title": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "description": "International Conference on Applied Science Mathematics and Statistics (ICASMS)",
+    "url": "https://www.conferencealerts.in/event/icasms-2027-pune-2849679",
+    "deadline": null,
+    "event_date": null,
+    "location": "India",
+    "category": "Workshop / School",
+    "source_name": "Conference Alerts India Stat",
+    "source_url": "https://www.conferencealerts.in/india/statistics",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:55:47.168544+00:00"
+  },
+  {
+    "id": "55177185eb0a883b5b474b7e600d57fc",
+    "title": "International Conference on Discrete Mathematics and Graph Algorithms",
+    "description": "International Conference on Discrete Mathematics and Graph Algorithms ICDMGA",
+    "url": "https://www.allconferencealert.com/conference/discrete-mathematics-and-graph-algorithms-toronto-canada-apr-2027-3270029",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert World Math",
+    "source_url": "https://www.allconferencealert.com/mathematics.html",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:56:20.339867+00:00"
+  },
+  {
+    "id": "eb6c24263d4c9ba7bdc58c298dbecb1b",
+    "title": "Official site ↗",
+    "description": "Official site ↗",
+    "url": "https://www.sfer.co.in/conferences/international-conference-on-industrial-and-applied-mathematics-for-sustainability-jakarta-indonesia-17th-january-2027/?utm_source=allconferencealert&utm_medium=referral&utm_campaign=recommended",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert Com",
+    "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:57:30.509493+00:00"
+  },
+  {
+    "id": "b32e3ab301c555e9cbc74e4eda135581",
+    "title": "International Conference on Quantum Simulation Methods, Applied Mathematics and Physics",
+    "description": "International Conference on Quantum Simulation Methods, Applied Mathematics and Physics ICQSMAMP",
+    "url": "https://www.allconferencealert.com/conference/quantum-simulation-methods-applied-mathematics-and-physics-denver-usa-feb-2027-3251772",
+    "deadline": null,
+    "event_date": null,
+    "location": "World",
+    "category": "Conference",
+    "source_name": "AllConferenceAlert Com",
+    "source_url": "https://www.allconferencealert.com/applied-mathematics.html",
+    "is_new": true,
+    "scraped_at": "2027-01-02T06:57:30.509635+00:00"
   }
 ]
